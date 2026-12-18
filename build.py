@@ -290,10 +290,10 @@ def page(title, desc, path, body, schema=None):
 <link rel="canonical" href="{canon}">
 <meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:type" content="article"><meta name="robots" content="index,follow">
-<link rel="stylesheet" href="{BASE}/style.css">{ld}</head><body>
+<link rel="stylesheet" href="{BASE}/style.css">{ld}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9358198500312097" crossorigin="anonymous"></script></head><body>
 <header><a href="{BASE}/">{SITE}</a><nav><a href="{BASE}/">Home</a><a href="{BASE}/affiliate-disclosure.html">Affiliate Disclosure</a><a href="{BASE}/privacy.html">Privacy</a><a href="{BASE}/about.html">About</a></nav></header>
 <main>{body}</main>
-<footer>{SITE} — {TAG}. Prices and specs change; verify with the retailer/manufacturer before buying.</footer>
+<footer>{SITE} — {TAG}. Operated by Jiangling He, Chongqing, China. <a href="{BASE}/about.html">About</a> · <a href="{BASE}/affiliate-disclosure.html">Affiliate Disclosure</a>. Prices and specs change; verify with the retailer/manufacturer before buying.</footer>
 </body></html>"""
 
 def article_html(a):
@@ -338,9 +338,18 @@ def main():
 <p>Our hosting provider may log standard server data (IP address, browser type, pages visited) for security and operations. If we add analytics or affiliate links in future, this page will be updated before they go live, and affiliate networks may set cookies to attribute purchases.</p>
 <p>Questions: contact the site editor via the GitHub repository issues page.</p>""")
     open(os.path.join(OUT,"privacy.html"),"w").write(priv)
-    about = page("About","Who writes SiteToolGuide and how guides are produced.","about.html",
-      """<h1>About SiteToolGuide</h1><p>SiteToolGuide is written by a civil site engineer with six years on highway, bridge and building projects (planning, scheduling, site coordination and construction documentation), now publishing English buyer's guides for the measuring tools and safety gear used on those sites.</p>
-<p>Method: manufacturer datasheets and standards checked at publication, site-experience judgement for durability and workflow, clear disclosure of affiliate status, and no invented hands-on test claims.</p>""")
+    about = page("About","SiteToolGuide Network is operated by Jiangling He, based in Chongqing, China. SaaS tool reviews, comparisons and guides.","about.html",
+      """<h1>About SiteToolGuide Network</h1>
+<p><strong>SiteToolGuide Network is operated by Jiangling He, based in Chongqing, China.</strong></p>
+<p>We publish SaaS tool reviews, comparisons and guides covering AI, productivity, marketing and e-commerce tools, alongside English buyer's guides for construction measuring tools and safety gear written from six years of civil site engineering experience on highway, bridge and building projects (planning, scheduling, site coordination and construction documentation).</p>
+<p>The operator also runs Amazon US and Amazon Japan stores and a Xianyu shop in China, so our e-commerce and tool coverage comes from day-to-day selling and site work, not from press releases.</p>
+<p>Method: manufacturer datasheets, published standards and vendor documentation checked at publication; clear disclosure of affiliate status; and no invented hands-on test claims.</p>
+<h2>Contact</h2>
+<p>Operator: Jiangling He, Chongqing, China<br>
+Email: <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a><br>
+LinkedIn: <a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.com/in/jiangling-he-a23117440</a></p>
+<h2>Affiliate disclosure</h2>
+<p>Some links on this site are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Recommendations are based on documented specifications, standards and operating experience, not paid placement. See our full <a href="https://kkvlove.github.io/sitetoolguide/affiliate-disclosure.html">affiliate disclosure</a>.</p>""")
     open(os.path.join(OUT,"about.html"),"w").write(about)
     urls = [f"{BASE}/"] + [f"{BASE}/{a['slug']}.html" for a in ARTICLES] + [f"{BASE}/affiliate-disclosure.html",f"{BASE}/privacy.html",f"{BASE}/about.html"]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
