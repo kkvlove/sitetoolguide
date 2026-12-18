@@ -385,100 +385,444 @@ ARTICLES = [
   faqs=[("How warm is warm enough?","40 g insulation for cool wet work, 100 g+ for stationary winter work; active crews need less than they expect."),
         ("Waterproof or water-resistant?","Membrane waterproof for wet concrete, snow and rain; treated leather only for dry cold."),
         ("Can I keep dexterity in winter gloves?","Yes with pre-curved, thinner-palm designs and liner gloves for the coldest tasks; bulky gauntlets trade feel for warmth.")]),
+ dict(slug="best-work-pants-outdoor-work", cat="Outdoor & Workwear",
+  title="Best Work Pants for Outdoor Work and Site Crews (2026 Buyer's Guide)",
+  desc="Fabric weight, knee-pad pockets, stretch, water resistance and pocket layout compared for construction, utilities and outdoor work.",
+  intro="Work pants take more abrasion than any other garment on site: kneeling on concrete, climbing formwork, brushing rebar and aggregate. The right pair balances fabric toughness against mobility and heat, and the details that matter — knee-pad pockets, gusseted crotch, pocket layout — are exactly what separates workwear brands from hiking trousers. This guide compares the established work-pant classes using manufacturer specifications checked in December 2026.",
+  criteria=["Fabric: canvas duck (10–12 oz) resists abrasion best; ripstop blends are lighter and cooler; stretch panels at knee and crotch prevent seam blowouts when kneeling and climbing.",
+   "Knee-pad pockets: top-loading or bottom-loading pockets that accept foam inserts beat strap-on pads for all-day kneeling; check insert size compatibility.",
+   "Water resistance: DWR-treated fabric sheds light rain and concrete splashes; fully waterproof pants are a separate rain-gear layer, not a daily pant.",
+   "Pocket layout: cargo and tool pockets sized for tape, marker and phone; a hammer loop if you carry one; avoid back-pocket-only designs for site work.",
+   "Fit and articulation: pre-bent knees and a gusseted crotch matter more than brand; slim fashion cuts restrict kneeling and ladder work.",
+   "Hi-vis options: EN ISO 20471 / ANSI 107 rated trousers exist for road and rail work; standard colours do not meet hi-vis class on their own."],
+  picks=[
+   dict(name="Carhartt Rugged Flex / canvas work-pant class", best="Best all-round site pant",
+    specs="Canvas duck with stretch · knee-pad pocket options · reinforced pockets · multiple fits",
+    body="The reference work pant in North America: tough canvas, sensible pockets and wide size range. Check the exact model for knee-pad pockets and stretch content, as the range spans basic to premium."),
+   dict(name="Dickies / Red Kap work-pant class", best="Best value and uniform programs",
+    specs="Poly-cotton twill · wrinkle-resistant · cargo and carpenter variants",
+    body="Lighter and cheaper than canvas duck, easy to wash, and the standard for uniform issue. Less abrasion resistance for heavy groundworks; good for finishing trades and warehouse work."),
+   dict(name="Helly Hansen Workwear / Fristads class (EU workwear)", best="Best technical features",
+    specs="Stretch panels · knee-pad pockets to EN 14404 · hi-vis options · articulated knees",
+    body="European workwear brands lead on ergonomics: articulated knees, certified knee-pad systems and hi-vis variants. Verify EN 14404 knee protection level if kneeling is your main hazard."),
+   dict(name="Softshell hiking-pant class (e.g. outdoor brands)", best="Best for surveyors and inspectors",
+    specs="Stretch softshell · DWR finish · light weight · no tool pockets",
+    body="Comfortable for walking distance and light duties, and sheds light rain. Not built for kneeling on concrete or carrying tools; choose workwear cuts for trade work.")],
+  mistakes=["Buying hiking trousers for kneeling trades; the knees wear through in weeks without reinforcement or pad pockets.",
+   "Ignoring knee protection: repeated kneeling on concrete is a documented injury risk; use pad pockets or strap-on pads.",
+   "Choosing the heaviest canvas for summer work and overheating; match fabric weight to season."],
+  faqs=[("Canvas or ripstop work pants?","Canvas duck for abrasion and kneeling; ripstop blends for hot weather and lighter duties."),
+        ("Do I need knee-pad pockets?","If you kneel daily, yes — inserts in pockets stay in place better than strap-on pads."),
+        ("Are DWR work pants waterproof?","No. DWR sheds light rain; sustained rain needs proper rain gear over the top.")]),
+ dict(slug="best-thermal-base-layers-outdoor-work", cat="Outdoor & Workwear",
+  title="Best Thermal Base Layers for Outdoor Work and Winter Sites (2026 Guide)",
+  desc="Merino vs synthetic, fabric weights, moisture management and layering compared for cold-weather crews, hikers and skiers.",
+  intro="A base layer's job is moisture management, not just warmth: sweat that stays on skin chills you at every break. Outdoor crews, winter site workers and skiers all solve the same problem with the same two material families — merino wool and synthetics — in different fabric weights. This guide compares the classes using manufacturer specifications checked in December 2026.",
+  criteria=["Material: merino wool regulates temperature and resists odour over multi-day wear; synthetics (polyester/polypropylene) dry faster and cost less but hold odour sooner.",
+   "Fabric weight: lightweight (~150 g/m²) for active work and mild cold; midweight (~200–250 g/m²) for winter site work; heavyweight (250 g/m²+) for stationary sub-zero work.",
+   "Fit: base layers work skin-tight; a loose fit traps cold air and wicks poorly. Size for contact, not comfort-loose.",
+   "Seams and zones: flatlock seams prevent chafing under harnesses and tool belts; mesh zones under arms dump heat during exertion.",
+   "Zip neck vs crew: a quarter-zip lets you vent on climbs and seal up at breaks — the single most useful feature for variable work rates.",
+   "Care: merino needs gentle washing; synthetics tolerate site laundry. Check shrinkage and pilling guidance before buying multiples."],
+  picks=[
+   dict(name="Merino midweight class (e.g. Smartwool / Icebreaker 200–250 lines)", best="Best all-round winter base layer",
+    specs="100% or blended merino · 200–250 g/m² · natural odour resistance · flatlock seams",
+    body="The default recommendation for winter outdoor work: warm when damp, comfortable across temperature swings, and wearable for several days. Higher price and gentler care are the trades."),
+   dict(name="Synthetic grid-fleece class (e.g. Polartec Power Grid styles)", best="Best for high-exertion work",
+    specs="Polyester grid fleece · fast drying · high warmth-to-weight · zip-neck options",
+    body="Grid construction traps air while venting moisture, ideal for crews who alternate hard exertion with standing. Odour builds faster than merino; wash more often."),
+   dict(name="Budget synthetic thermal class", best="Best value / crew issue",
+    specs="Polyester or polypropylene · lightweight to midweight · low cost per set",
+    body="Perfectly functional moisture management at low cost; buy several sets and rotate. Check seam quality and sizing consistency between batches."),
+   dict(name="Heavyweight expedition class (250 g/m²+ merino or synthetic)", best="Best for stationary sub-zero work",
+    specs="Heavy fabric weight · maximum insulation · often brushed interior",
+    body="For crane spotting, inspection and other low-output roles in deep cold. Too warm for active work — you will sweat through it and chill at breaks.")],
+  mistakes=["Wearing cotton thermals: cotton holds moisture and chills; it has no place in a winter layering system.",
+   "Buying one heavyweight set for active work instead of a midweight you can vent and layer over.",
+   "Loose fit: air gaps kill wicking; base layers should fit like a second skin."],
+  faqs=[("Merino or synthetic base layers?","Merino for multi-day wear and temperature regulation; synthetics for fast drying and budget."),
+        ("What fabric weight for winter site work?","Midweight 200–250 g/m² for most winter work; heavyweight only for stationary sub-zero roles."),
+        ("Can I wear base layers under hi-vis?","Yes — base layers sit under your rated hi-vis outer layer, which must remain the visible garment.")]),
+ dict(slug="best-work-backpacks-site-outdoor", cat="Outdoor & Workwear",
+  title="Best Work Backpacks for Site Engineers, Commuters and Outdoor Use (2026)",
+  desc="Capacity, laptop protection, tool organisation, water resistance and harness comfort compared for site and outdoor carry.",
+  intro="A site engineer's backpack carries a laptop, drawings, measuring kit, PPE and lunch — and gets dropped on concrete, rained on, and stuffed into site cabins. Outdoor packs solve the weather and comfort side; tool packs solve organisation and durability. This guide compares the classes that bridge both, using manufacturer specifications checked in December 2026.",
+  criteria=["Capacity: 20–25 L for daily laptop-plus-essentials; 28–35 L if you carry PPE, boots or a change of clothes; bigger invites overload.",
+   "Laptop protection: a suspended, padded sleeve that keeps the laptop off the pack floor when dropped; check the stated laptop size against your machine.",
+   "Water resistance: DWR plus covered zips handles rain showers; a built-in or separate rain cover is needed for sustained rain. Fully waterproof packs exist for washdown environments.",
+   "Organisation: separate compartments for tools, documents and wet gear; a hard case or pocket for laser measure and instruments.",
+   "Harness: padded shoulder straps, sternum strap and a ventilated back panel for walking distance; hip belts help above ~8 kg loads.",
+   "Durability: ballistic nylon or heavy polyester (600D+) with reinforced base; zips are the usual failure point — look for quality zip brands and storm flaps."],
+  picks=[
+   dict(name="Tool-backpack class (e.g. Klein / Veto Pro Pac style)", best="Best for tools-first carry",
+    specs="Moulded or reinforced base · dense tool pockets · heavy fabric · laptop options on some models",
+    body="Built to stand upright on site and swallow hand tools. Heavier and less comfortable over distance than outdoor packs; check laptop provision, as many tool packs assume none."),
+   dict(name="Outdoor daypack class (e.g. Osprey / Deuter 25–32 L lines)", best="Best comfort for walking and travel",
+    specs="Ventilated back system · hip belt · rain cover options · hydration compatible",
+    body="The comfort benchmark for carrying loads on foot, with real weather protection. Tool organisation is generic; use pouches for instruments and small kit."),
+   dict(name="Commuter/urban pack class (e.g. Bellroy / Aer style)", best="Best laptop and document protection",
+    specs="Suspended laptop sleeve · weatherproof zips · clean profile · 20–25 L",
+    body="Excellent for office-to-site days and travel. Less abrasion tolerance than tool or outdoor packs; keep it off rough ground."),
+   dict(name="Waterproof roll-top class", best="Best for wet environments",
+    specs="Welded seams · roll-top closure · fully waterproof main compartment",
+    body="For marine, utilities and washdown work where rain covers are not enough. Organisation is minimal; everything goes in one dry tube.")],
+  mistakes=["Carrying instruments loose with tools; a laser measure needs its case or a padded pocket.",
+   "Buying capacity for the biggest day and hauling it half-empty daily; match litres to your normal load.",
+   "Trusting 'water-resistant' for a laptop in sustained rain without a rain cover or dry bag."],
+  faqs=[("What size backpack for site work?","25–32 L covers laptop, PPE and daily kit for most engineers and supervisors."),
+        ("Tool pack or outdoor pack?","Tool pack if hand tools dominate; outdoor pack if walking distance and weather dominate."),
+        ("How do I keep a laptop dry?","Suspended sleeve plus rain cover, or a dry bag inside the pack for sustained rain.")]),
+ dict(slug="safety-toe-vs-soft-toe-boots", cat="Outdoor & Workwear",
+  title="Safety Toe vs Soft Toe Boots: Standards, Rules and How to Choose (2026)",
+  desc="ASTM F2413 and EN ISO 20345 explained: steel, composite and alloy toes vs soft-toe hikers, and when each is allowed on site.",
+  intro="The most consequential boot decision on a construction site is not brand or waterproofing — it is whether the toe is certified. Safety-toe standards exist because dropped loads, rolling equipment and punctures are routine hazards, and site rules increasingly ban soft-toe footwear outright. This guide explains the standards and the trade-offs, checked against published standards in December 2026.",
+  criteria=["US standard: ASTM F2413 covers impact and compression resistance (I/75, C/75 ratings), plus optional electrical hazard (EH), puncture resistance (PR) and metatarsal protection (Mt).",
+   "EU standard: EN ISO 20345 classes SB to S7; S3 adds waterproof upper, cleated outsole and penetration resistance — the common construction specification.",
+   "Toe materials: steel is slimmest and cheapest; composite is lighter, non-conductive and warmer in winter; aluminium alloy sits between. All must pass the same impact tests to be certified.",
+   "Soft toe: hiking and trail boots offer comfort and mobility but zero certified impact protection; acceptable only where site rules explicitly allow them (some surveying, inspection and office-adjacent roles).",
+   "Beyond the toe: puncture-resistant midsoles for nail-strewn sites, EH rating near electrical work, slip resistance (ASTM F3445 / EN SRC) for wet decks.",
+   "Fit consequence: safety toes need toe-box volume; size with work socks and check width options, especially with composite toes."],
+  picks=[
+   dict(name="Composite-toe safety boot class", best="Best default for most site roles",
+    specs="ASTM F2413 / EN ISO 20345 S3 options · non-metallic · lighter than steel · cold-bridge free",
+    body="The modern default: certified protection without steel's weight, conductivity or winter cold bridge. Slightly bulkier toe box; try with thick socks."),
+   dict(name="Steel-toe safety boot class", best="Best slim fit and value",
+    specs="ASTM F2413 / EN ISO 20345 · slimmest profile · widely available · conducts cold",
+    body="Still the slimmest and often cheapest certified option, with the widest size range. In winter, pair with insulated socks; the toe cap conducts cold."),
+   dict(name="Alloy-toe (aluminium) class", best="Best lightweight certified option",
+    specs="ASTM F2413 · lighter than steel · slimmer than composite",
+    body="A middle path for athletic-style safety shoes and boots. Verify the exact model certification; alloy toes appear in lighter footwear where other protections may be absent."),
+   dict(name="Soft-toe waterproof hiker class", best="Only where rules allow",
+    specs="Waterproof membrane · trail outsole · no impact certification",
+    body="Comfortable for distance walking, surveying and inspection where permitted. Never a substitute where safety footwear is mandated — check the site induction rules first.")],
+  mistakes=["Assuming a sturdy hiker counts as safety footwear; without ASTM/EN certification it does not.",
+   "Buying safety boots without checking site-specific requirements (EH, PR, metatarsal, hi-vis) at induction.",
+   "Sizing safety boots like trainers; the toe cap needs volume, especially with winter socks."],
+  faqs=[("Composite or steel toe?","Composite for weight and winter warmth; steel for slim fit and value. Both meet the same impact standard."),
+        ("What does S3 mean?","EN ISO 20345 S3: safety toe, closed heel, antistatic, energy absorption, penetration resistance, waterproof upper and cleated outsole."),
+        ("Can I wear hiking boots on site?","Only if site rules allow soft-toe footwear. Most construction sites require certified safety toes.")]),
+ dict(slug="best-waterproof-jackets-outdoor-work", cat="Outdoor & Workwear",
+  title="Best Waterproof Jackets for Outdoor Work, Hiking and Site Use (2026)",
+  desc="Membranes, waterproof ratings, breathability, hi-vis and hard-hat hoods compared for crews who work in the rain.",
+  intro="A waterproof jacket for work has harder requirements than a hiking shell: it must survive abrasion, fit over layers and tool belts, often carry a hi-vis rating, and keep working through a full shift of rain. This guide compares the jacket classes that meet those demands, using manufacturer specifications and standards checked in December 2026.",
+  criteria=["Waterproof rating: ~10,000 mm water column with taped seams is the practical floor for all-day rain; 20,000 mm+ for storm exposure. Seam taping matters as much as the number.",
+   "Breathability and venting: pit zips and mesh linings dump heat during physical work; fully sealed PVC keeps rain out and sweat in.",
+   "Hi-vis compliance: ANSI/ISEA 107 (US) or EN ISO 20471 (EU) class-rated jackets for road, rail and plant work; check the class with hood up and jacket open.",
+   "Hood: hard-hat-compatible or helmet-fitting hoods for site work; a standard hiking hood often will not fit over a helmet.",
+   "Durability: heavier face fabrics (70D+) and reinforced shoulders for carrying materials; ultralight shells tear on formwork and rebar.",
+   "Layering room: size to fit over insulation and a tool belt without restricting reach; check hem length when bending."],
+  picks=[
+   dict(name="Helly Hansen Workwear / Fristads hi-vis shell class", best="Best professional site jacket",
+    specs="EN 343 rain protection · EN ISO 20471 hi-vis options · taped seams · hard-hat hood",
+    body="Purpose-built for crews: rated hi-vis, helmet hood and workwear durability. The benchmark where compliance matters."),
+   dict(name="Carhartt Storm Defender / workwear shell class", best="Best breathable work jacket",
+    specs="Waterproof-breathable membrane · taped seams · workwear pockets · durable face fabric",
+    body="For active crews who need breathability with durability. Confirm hi-vis rating separately; not every colourway is class-rated."),
+   dict(name="Outdoor hardshell class (e.g. Gore-Tex 3-layer jackets)", best="Best storm protection and breathability",
+    specs="3-layer membrane · 20,000 mm+ class ratings · pit zips · helmet-compatible hoods on alpine models",
+    body="The performance ceiling for rain and wind, proven in mountains. No hi-vis rating and lighter face fabrics; best for inspection, surveying and outdoor supervision roles."),
+   dict(name="PVC / PU rain-jacket class", best="Best for standing water and washdown",
+    specs="Fully waterproof coating · hose-cleanable · low breathability · low cost",
+    body="Impermeable and cheap for concrete washout, pressure washing and fishing-style work. Sweat management is poor; not for high-exertion shifts.")],
+  mistakes=["Wearing a hiking shell where hi-vis is required; the rating, not the colour, is what counts.",
+   "Buying on waterproof number alone and ignoring seam taping and venting.",
+   "Standard synthetics where flame-resistant clothing is required; buy FR-rated rainwear specifically."],
+  faqs=[("What waterproof rating do I need?","Around 10,000 mm with taped seams for all-day rain; higher for storm exposure."),
+        ("Do work jackets need hi-vis?","Near traffic or moving plant, yes — ANSI 107 or EN ISO 20471 class-rated garments."),
+        ("Hardshell or workwear shell?","Workwear shell for durability and compliance; outdoor hardshell for maximum weather performance in non-hi-vis roles.")]),
+ dict(slug="winter-workwear-layering-system", cat="Outdoor & Workwear",
+  title="Winter Workwear Layering System: Base, Mid and Shell Explained (2026)",
+  desc="How to layer base layers, insulation and waterproof shells for winter site work, with cold-stress guidance and a practical kit list.",
+  intro="Cold-weather workwear works as a system, not as one thick coat: a moisture-managing base layer, insulation matched to your work rate, and a windproof/waterproof shell, plus head, hand and foot protection. Get the system right and you stay warm through exertion and breaks; get it wrong and you sweat, then freeze. This guide lays out the system using manufacturer guidance and cold-stress standards checked in December 2026.",
+  criteria=["Base layer: merino or synthetic, midweight for winter; never cotton. Quarter-zip for venting between exertion and standing.",
+   "Mid layer insulation: fleece for active work (breathes, tolerates damp), synthetic insulated jackets for stationary work and breaks; down loses insulation when wet.",
+   "Shell: windproof at minimum; waterproof-breathable with taped seams for rain and wet snow; hi-vis rated where required.",
+   "Work-rate matching: active crews need less insulation than they expect; stationary roles (spotting, inspection) need the most. Layer so you can shed one level in seconds.",
+   "Extremities: insulated waterproof boots with wool socks, liner-plus-shell glove system, and a helmet liner or balaclava — head and hands drive comfort complaints.",
+   "Cold-stress awareness: OSHA and NIOSH guidance stresses recognising hypothermia and frostbite signs, scheduled warm-up breaks, and dry spare layers; employers should have a cold-weather plan."],
+  picks=[
+   dict(name="Active crew system (groundworks, formwork, steel fixing)", best="High work rate",
+    specs="Midweight base · fleece mid · breathable shell · 200 g insulated boots · dexterity gloves + liners",
+    body="Built to dump heat: vent the shell, shed the fleece at peak exertion, keep dry spares in the cabin. Over-insulating is the main failure mode."),
+   dict(name="Stationary system (inspection, spotting, surveying)", best="Low work rate, deep cold",
+    specs="Heavyweight base · synthetic insulated jacket · waterproof shell · 400–600 g boots · gauntlet gloves",
+    body="Maximum insulation with windproofing; add hand warmers and a thermos routine. Mobility matters less than heat retention."),
+   dict(name="Wet-cold system (rain just above freezing)", best="Hardest conditions",
+    specs="Synthetic base (dries fast) · synthetic insulation (warm when damp) · fully taped waterproof shell and bibs",
+    body="Wet cold defeats down and cotton. Synthetics throughout, sealed seams, and a full dry change in the vehicle or cabin."),
+   dict(name="Budget crew-issue system", best="Value",
+    specs="Synthetic thermals · fleece · PVC or PU rain set · insulated boots",
+    body="Functional at low cost if sizes fit and spares rotate. Spend first on boots and gloves; extremities fail before torsos.")],
+  mistakes=["One thick coat over cotton: sweat-soaked cotton chills you at the first break.",
+   "No dry spare layer; a single soaking ends the shift or worse.",
+   "Ignoring wind: windproofing the shell matters as much as insulation grams."],
+  faqs=[("How many layers for winter site work?","Three: base, insulation, shell — adjusted to work rate, plus head/hand/foot protection."),
+        ("Fleece or insulated jacket as mid layer?","Fleece for active work; synthetic insulated jacket for stationary work and breaks."),
+        ("What is the biggest winter mistake?","Cotton next to skin and over-insulating during exertion, then chilling in damp layers.")]),
 ]
 
-CSS = """*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#17202a;line-height:1.65;background:#fff}
-header{background:#0f2a43;color:#fff;padding:14px 20px}header a{color:#fff;text-decoration:none;font-weight:700;font-size:20px}
-nav a{color:#cfe3f5;margin-right:16px;font-size:14px;font-weight:400}
-main{max-width:860px;margin:0 auto;padding:24px 20px 60px}h1{font-size:32px;line-height:1.25}h2{margin-top:36px}
-.card{border:1px solid #dde5ec;border-radius:10px;padding:16px 18px;margin:14px 0}.specs{color:#44566a;font-size:14px}
-.best{color:#0b6e4f;font-weight:700}.disclosure{background:#fff7e6;border:1px solid #f0d9a0;border-radius:8px;padding:12px 16px;font-size:14px}
-footer{background:#f2f5f8;padding:20px;text-align:center;font-size:13px;color:#556}
-a{color:#0b5cad}.meta{color:#667;font-size:13px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #dde5ec;padding:8px;text-align:left}"""
+CSS = """*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;color:#17202a;line-height:1.65;background:#f7f9fb}
+header{background:#0f2a43;color:#fff;padding:16px 20px}
+header .brand{color:#fff;text-decoration:none;font-weight:800;font-size:22px;letter-spacing:.2px}
+header .tagline{color:#b9d2e8;font-size:13px;margin-top:2px}
+nav{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px 16px}
+nav a{color:#cfe3f5;text-decoration:none;font-size:14px}
+nav a:hover{text-decoration:underline}
+main{max-width:920px;margin:0 auto;padding:28px 20px 64px;background:#fff;box-shadow:0 1px 4px rgba(15,42,67,.06)}
+h1{font-size:32px;line-height:1.25;margin:.2em 0 .5em}
+h2{margin-top:38px;font-size:23px;border-bottom:2px solid #e3ebf2;padding-bottom:6px}
+h3{font-size:18px}
+a{color:#0b5cad}
+.card{border:1px solid #dde5ec;border-radius:12px;padding:16px 18px;margin:14px 0;background:#fbfcfe}
+.card h3{margin:.25em 0}
+.card:hover{border-color:#b9d2e8}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid .card{margin:0}
+@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:26px}main{padding:20px 14px 48px}}
+.specs{color:#44566a;font-size:14px}
+.best{color:#0b6e4f;font-weight:700;margin:0}
+.disclosure{background:#fff7e6;border:1px solid #f0d9a0;border-radius:8px;padding:12px 16px;font-size:14px;margin:16px 0}
+.author{background:#eef4fa;border:1px solid #cfdfef;border-radius:8px;padding:12px 16px;font-size:14px;margin:18px 0}
+.breadcrumb{font-size:13px;color:#667;margin-bottom:8px}
+.breadcrumb a{color:#0b5cad;text-decoration:none}
+.meta{color:#667;font-size:13px}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{background:#0f2a43;color:#fff;text-align:left}
+td,th{border:1px solid #dde5ec;padding:8px 10px;vertical-align:top}
+tr:nth-child(even) td{background:#f4f8fb}
+footer{background:#0f2a43;color:#cfe3f5;padding:24px 20px;text-align:center;font-size:13px;line-height:1.8}
+footer a{color:#fff}
+.hero{background:linear-gradient(135deg,#0f2a43,#17507e);color:#fff;border-radius:14px;padding:26px 24px;margin-bottom:8px}
+.hero h1{color:#fff;margin-top:0}
+.hero p{color:#d7e7f5}
+.catband{background:#eef4fa;border-radius:10px;padding:14px 18px;margin:18px 0}
+"""
 
-def page(title, desc, path, body, schema=None):
+CAT_SLUGS = {
+    "Measuring Tools": "measuring-tools",
+    "Safety Gear": "safety-gear",
+    "Outdoor & Workwear": "outdoor-workwear",
+    "Site Tools": "site-tools",
+}
+CAT_INTRO = {
+    "Measuring Tools": "Laser distance measurers, laser levels, tape measures and angle finders — the instruments site engineers use daily, compared on range, accuracy, sealing and daylight visibility from manufacturer datasheets.",
+    "Safety Gear": "Eye, hearing, respiratory, hand and knee protection compared against ANSI/ISEA, OSHA and EN standards, so the rating on the box matches the hazard on your site.",
+    "Outdoor & Workwear": "Waterproof boots, rain gear, headlamps, winter gloves, work pants, base layers and packs — gear for crews who work outdoors in bad weather, reviewed from a site engineer's perspective with the same standards outdoor retailers use.",
+    "Site Tools": "Tool belts, carry systems and the daily measuring kit — what a site engineer actually carries, and in what order to buy it.",
+}
+NAV = [("Home", ""), ("Outdoor & Workwear", "category-outdoor-workwear.html"),
+       ("Measuring Tools", "category-measuring-tools.html"), ("Safety Gear", "category-safety-gear.html"),
+       ("About", "about.html"), ("Editorial Policy", "editorial-policy.html"),
+       ("Contact", "contact.html"), ("Affiliate Disclosure", "affiliate-disclosure.html")]
+
+def page(title, desc, path, body, schema=None, og_type="article"):
     canon = f"{BASE}/{path}" if path else f"{BASE}/"
-    ld = f'<script type="application/ld+json">{json.dumps(schema)}</script>' if schema else ""
+    ld = ""
+    if schema:
+        items = schema if isinstance(schema, list) else [schema]
+        ld = "".join(f'<script type="application/ld+json">{json.dumps(s)}</script>' for s in items)
+    nav = "".join(f'<a href="{BASE}/{p}">{html.escape(t)}</a>' if p else f'<a href="{BASE}/">{html.escape(t)}</a>' for t, p in NAV)
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)} | {SITE}</title>
 <meta name="description" content="{html.escape(desc)}">
 <link rel="canonical" href="{canon}">
 <meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">
-<meta property="og:type" content="article"><meta name="robots" content="index,follow">
+<meta property="og:type" content="{og_type}"><meta property="og:url" content="{canon}"><meta property="og:site_name" content="{SITE}">
+<meta name="twitter:card" content="summary"><meta name="robots" content="index,follow">
 <link rel="stylesheet" href="{BASE}/style.css">{ld}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9358198500312097" crossorigin="anonymous"></script></head><body>
-<header><a href="{BASE}/">{SITE}</a><nav><a href="{BASE}/">Home</a><a href="{BASE}/affiliate-disclosure.html">Affiliate Disclosure</a><a href="{BASE}/privacy.html">Privacy</a><a href="{BASE}/about.html">About</a></nav></header>
+<header><a class="brand" href="{BASE}/">{SITE}</a><div class="tagline">{TAG}</div><nav>{nav}</nav></header>
 <main>{body}</main>
-<footer>{SITE} — {TAG}. Operated by Jiangling He, Chongqing, China. <a href="{BASE}/about.html">About</a> · <a href="{BASE}/affiliate-disclosure.html">Affiliate Disclosure</a>. Prices and specs change; verify with the retailer/manufacturer before buying.</footer>
+<footer>{SITE} — {TAG}.<br>Operated by Jiangling He, Chongqing, China · <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a><br>
+<a href="{BASE}/about.html">About</a> · <a href="{BASE}/editorial-policy.html">Editorial Policy</a> · <a href="{BASE}/contact.html">Contact</a> · <a href="{BASE}/affiliate-disclosure.html">Affiliate Disclosure</a> · <a href="{BASE}/privacy.html">Privacy</a><br>
+Prices and specs change; verify with the retailer/manufacturer before buying.</footer>
 </body></html>"""
+
+def card(a):
+    return (f'<div class="card"><p class="meta">{html.escape(a["cat"])} · Updated {TODAY}</p>'
+            f'<h3><a href="{BASE}/{a["slug"]}.html">{html.escape(a["title"])}</a></h3>'
+            f'<p>{html.escape(a["desc"])}</p></div>')
+
+def breadcrumb(items):
+    parts = []
+    for label, path in items:
+        if path is None:
+            parts.append(html.escape(label))
+        elif path == "":
+            parts.append(f'<a href="{BASE}/">{html.escape(label)}</a>')
+        else:
+            parts.append(f'<a href="{BASE}/{path}">{html.escape(label)}</a>')
+    return f'<p class="breadcrumb">{" &rsaquo; ".join(parts)}</p>'
+
+AUTHOR_BOX = f"""<div class="author"><strong>By Jiangling He, civil site engineer.</strong>
+Six years on highway, bridge and building sites in China (site engineering, planning &amp; scheduling,
+construction documentation), now writing buyer's guides from manufacturer specifications and published
+standards. <a href="{BASE}/about.html">About the author</a> ·
+<a href="{BASE}/editorial-policy.html">How we review</a></div>"""
 
 def article_html(a):
     picks = "".join(f"""<div class="card"><p class="best">{html.escape(p['best'])}</p><h3>{html.escape(p['name'])}</h3>
 <p class="specs">{html.escape(p['specs'])}</p><p>{html.escape(p['body'])}</p>
-<p><em>Affiliate link placeholder — to be replaced after CJ / Awin / Amazon Associates approval. No commission link is active yet.</em></p></div>""" for p in a["picks"])
+<p><em>Affiliate link placeholder — to be replaced after affiliate program approval. No commission link is active yet.</em></p></div>""" for p in a["picks"])
     crit = "".join(f"<li>{html.escape(c)}</li>" for c in a["criteria"])
     mist = "".join(f"<li>{html.escape(m)}</li>" for m in a["mistakes"])
     faq = "".join(f"<h3>{html.escape(q)}</h3><p>{html.escape(ans)}</p>" for q, ans in a["faqs"])
     rows = "".join(f"<tr><td>{html.escape(p['name'])}</td><td>{html.escape(p['best'])}</td><td>{html.escape(p['specs'])}</td></tr>" for p in a["picks"])
-    body = f"""<p class="meta">{a['cat']} · Updated {TODAY} · By a civil site engineer (6 years highway, bridge & building sites)</p>
+    related = [x for x in ARTICLES if x["cat"] == a["cat"] and x["slug"] != a["slug"]][:4]
+    if len(related) < 4:
+        related += [x for x in ARTICLES if x["cat"] != a["cat"] and x["slug"] != a["slug"]][:4 - len(related)]
+    rel_cards = "".join(card(x) for x in related)
+    cat_path = f"category-{CAT_SLUGS[a['cat']]}.html"
+    body = f"""{breadcrumb([("Home", ""), (a["cat"], cat_path), (a["title"], None)])}
+<p class="meta">{html.escape(a['cat'])} · Updated {TODAY} · By Jiangling He, civil site engineer (6 years highway, bridge &amp; building sites)</p>
 <h1>{html.escape(a['title'])}</h1>
-<div class="disclosure"><strong>Affiliate disclosure:</strong> This page may contain affiliate links once our CJ / Awin / Amazon Associates / AvantLink accounts are approved. Until then, links are placeholders and earn nothing. Recommendations are based on manufacturer specs and site experience, not paid placement. See <a href="{BASE}/affiliate-disclosure.html">full disclosure</a>.</div>
+<div class="disclosure"><strong>Affiliate disclosure:</strong> This page may contain affiliate links once our affiliate accounts (including AvantLink, CJ and Amazon Associates) are approved. Until then, links are placeholders and earn nothing. Recommendations are based on manufacturer specs, published standards and site experience, not paid placement. See <a href="{BASE}/affiliate-disclosure.html">full disclosure</a> and our <a href="{BASE}/editorial-policy.html">editorial policy</a>.</div>
 <p>{html.escape(a['intro'])}</p>
-<h2>Quick comparison</h2><table><tr><th>Pick</th><th>Best for</th><th>Key specs</th></tr>{rows}</table>
+<h2>Quick comparison</h2><div class="tablewrap"><table><tr><th>Pick</th><th>Best for</th><th>Key specs</th></tr>{rows}</table></div>
 <h2>How to choose</h2><ul>{crit}</ul>
 <h2>Our picks in detail</h2>{picks}
 <h2>Common mistakes</h2><ul>{mist}</ul>
 <h2>FAQ</h2>{faq}
-<p class="meta">Method: manufacturer datasheets and standards (ANSI/ISEA, OSHA, NIOSH) checked {TODAY}; no hands-on lab testing claimed. Verify specs and prices before buying.</p>"""
-    schema = {"@context":"https://schema.org","@type":"Article","headline":a["title"],"dateModified":TODAY,
-              "author":{"@type":"Person","name":"SiteToolGuide editor, civil site engineer"}}
-    return page(a["title"], a["desc"], a["slug"]+".html", body, schema)
+{AUTHOR_BOX}
+<p class="meta">Method: manufacturer datasheets and published standards (ANSI/ISEA, ASTM, EN/ISO, OSHA, NIOSH) checked {TODAY}; no hands-on lab testing claimed. Verify specs and prices before buying. Questions or corrections: <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a>.</p>
+<h2>Related guides</h2><div class="grid">{rel_cards}</div>"""
+    schema = [
+        {"@context": "https://schema.org", "@type": "Article", "headline": a["title"],
+         "description": a["desc"], "datePublished": "2026-12-15", "dateModified": TODAY,
+         "author": {"@type": "Person", "name": "Jiangling He", "jobTitle": "Civil site engineer",
+                    "url": f"{BASE}/about.html"},
+         "publisher": {"@type": "Organization", "name": SITE, "url": f"{BASE}/"},
+         "mainEntityOfPage": f"{BASE}/{a['slug']}.html"},
+        {"@context": "https://schema.org", "@type": "FAQPage",
+         "mainEntity": [{"@type": "Question", "name": q,
+                         "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in a["faqs"]]},
+        {"@context": "https://schema.org", "@type": "BreadcrumbList",
+         "itemListElement": [
+             {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{BASE}/"},
+             {"@type": "ListItem", "position": 2, "name": a["cat"], "item": f"{BASE}/{cat_path}"},
+             {"@type": "ListItem", "position": 3, "name": a["title"]}]},
+    ]
+    return page(a["title"], a["desc"], a["slug"] + ".html", body, schema)
+
+def category_html(cat):
+    arts = [a for a in ARTICLES if a["cat"] == cat]
+    cards = "".join(card(a) for a in arts)
+    body = f"""{breadcrumb([("Home", ""), (cat, None)])}
+<h1>{html.escape(cat)} Guides</h1>
+<div class="catband"><p>{html.escape(CAT_INTRO.get(cat, ''))}</p>
+<p class="meta">{len(arts)} guides · Updated {TODAY} · By Jiangling He, civil site engineer</p></div>
+<div class="grid">{cards}</div>
+{AUTHOR_BOX}"""
+    schema = {"@context": "https://schema.org", "@type": "CollectionPage",
+              "name": f"{cat} Guides", "description": CAT_INTRO.get(cat, ""),
+              "url": f"{BASE}/category-{CAT_SLUGS[cat]}.html"}
+    return page(f"{cat} Guides", CAT_INTRO.get(cat, ""), f"category-{CAT_SLUGS[cat]}.html", body, schema, og_type="website")
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    with open(os.path.join(OUT,"style.css"),"w") as f: f.write(CSS)
+    with open(os.path.join(OUT, "style.css"), "w") as f:
+        f.write(CSS)
     cats = []
     for a in ARTICLES:
-        if a['cat'] not in cats: cats.append(a['cat'])
+        if a["cat"] not in cats:
+            cats.append(a["cat"])
+    # Outdoor first on the homepage: it is the category that matches outdoor/workwear merchants.
+    order = ["Outdoor & Workwear", "Measuring Tools", "Safety Gear", "Site Tools"]
+    cats.sort(key=lambda c: order.index(c) if c in order else 99)
     sections = ""
     for c in cats:
-        cards = "".join(f"""<div class="card"><p class="meta">{a['cat']}</p><h3><a href="{BASE}/{a['slug']}.html">{html.escape(a['title'])}</a></h3><p>{html.escape(a['desc'])}</p></div>""" for a in ARTICLES if a['cat'] == c)
-        sections += f"<h2>{html.escape(c)}</h2>{cards}"
+        cards = "".join(card(a) for a in ARTICLES if a["cat"] == c)
+        sections += (f'<h2><a href="{BASE}/category-{CAT_SLUGS[c]}.html">{html.escape(c)}</a></h2>'
+                     f'<p>{html.escape(CAT_INTRO.get(c, ""))}</p><div class="grid">{cards}</div>')
+    home_body = f"""<div class="hero"><h1>Construction measuring tools, safety gear &amp; outdoor workwear, chosen on site — not in a lab</h1>
+<p>{TAG}. Every guide states its method, checks manufacturer specs and published standards, and discloses affiliate status. No paid placements, no invented test results. Updated {TODAY} · {len(ARTICLES)} guides.</p></div>
+<p>Our <a href="{BASE}/category-outdoor-workwear.html">outdoor &amp; workwear guides</a> cover the gear crews actually wear in bad weather — waterproof work boots, rain gear, headlamps, winter gloves and layering systems — the same categories outdoor and workwear retailers stock, reviewed from a working site engineer's perspective. Measuring-tool and safety-gear guides apply the same method to instruments and PPE.</p>
+{sections}
+{AUTHOR_BOX}"""
     home = page("Construction Measuring Tools, Safety Gear & Outdoor Workwear Guides",
-        "Buyer's guides for laser measures, laser levels, tape measures, construction safety gear and outdoor workwear (waterproof boots, headlamps, rain gear, winter gloves), written from 6 years of site engineering experience.",
-        "", f"<h1>Construction measuring tools, safety gear & outdoor workwear, chosen on site — not in a lab</h1><p>{TAG}. Every guide states its method, checks manufacturer specs and standards, and discloses affiliate status. No paid placements, no invented test results. Updated {TODAY}.</p><p>Our outdoor & workwear guides cover the gear site crews actually wear in bad weather: waterproof work boots, headlamps for night work, rain gear and insulated winter gloves — the same categories outdoor and workwear retailers stock, reviewed from a site engineer's perspective.</p>{sections}")
-    open(os.path.join(OUT,"index.html"),"w").write(home)
+        "Buyer's guides for laser measures, laser levels, construction safety gear and outdoor workwear (waterproof boots, rain gear, headlamps, winter layering), written from 6 years of site engineering experience.",
+        "", home_body,
+        {"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": f"{BASE}/",
+         "author": {"@type": "Person", "name": "Jiangling He"}},
+        og_type="website")
+    open(os.path.join(OUT, "index.html"), "w").write(home)
     for a in ARTICLES:
-        open(os.path.join(OUT,a["slug"]+".html"),"w").write(article_html(a))
-    disc = page("Affiliate Disclosure","How SiteToolGuide earns money and how recommendations are made.","affiliate-disclosure.html",
-      """<h1>Affiliate Disclosure</h1><p>SiteToolGuide is a reader-supported buyer's guide. Once approved, we may earn a commission through CJ Affiliate, Awin, AvantLink and the Amazon Associates Program when you buy through links on this site, at no extra cost to you.</p>
-<p><strong>Current status (2026-12-18):</strong> affiliate accounts are not yet approved. Links marked as placeholders earn nothing and will be replaced only after approval.</p>
-<p>Recommendations are based on manufacturer specifications, published standards (ANSI/ISEA, OSHA, NIOSH) and the editor's construction site experience. We do not accept payment for placement or ranking, and we do not claim hands-on lab testing we have not performed.</p>""")
-    open(os.path.join(OUT,"affiliate-disclosure.html"),"w").write(disc)
-    priv = page("Privacy Policy","What data SiteToolGuide collects (almost none).","privacy.html",
-      """<h1>Privacy Policy</h1><p>This is a static website. We do not run accounts, comments, or contact forms, and we do not sell personal data.</p>
+        open(os.path.join(OUT, a["slug"] + ".html"), "w").write(article_html(a))
+    for c in cats:
+        open(os.path.join(OUT, f"category-{CAT_SLUGS[c]}.html"), "w").write(category_html(c))
+    disc = page("Affiliate Disclosure", "How SiteToolGuide earns money and how recommendations are made.", "affiliate-disclosure.html",
+      f"""{breadcrumb([("Home", ""), ("Affiliate Disclosure", None)])}
+<h1>Affiliate Disclosure</h1><p>SiteToolGuide is a reader-supported buyer's guide. Once approved, we may earn a commission through AvantLink, CJ Affiliate, Awin and the Amazon Associates Program when you buy through links on this site, at no extra cost to you.</p>
+<p><strong>Current status ({TODAY}):</strong> affiliate accounts are not yet approved. Links marked as placeholders earn nothing and will be replaced only after approval.</p>
+<p>Recommendations are based on manufacturer specifications, published standards (ANSI/ISEA, ASTM, EN/ISO, OSHA, NIOSH) and the editor's construction site experience. We do not accept payment for placement or ranking, and we do not claim hands-on lab testing we have not performed. See our <a href="{BASE}/editorial-policy.html">editorial policy</a>.</p>""")
+    open(os.path.join(OUT, "affiliate-disclosure.html"), "w").write(disc)
+    priv = page("Privacy Policy", "What data SiteToolGuide collects (almost none).", "privacy.html",
+      f"""{breadcrumb([("Home", ""), ("Privacy Policy", None)])}
+<h1>Privacy Policy</h1><p>This is a static website. We do not run accounts, comments, or contact forms, and we do not sell personal data.</p>
 <p>Our hosting provider may log standard server data (IP address, browser type, pages visited) for security and operations. If we add analytics or affiliate links in future, this page will be updated before they go live, and affiliate networks may set cookies to attribute purchases.</p>
-<p>Questions: contact the site editor at yundianmiao@outlook.com.</p>""")
-    open(os.path.join(OUT,"privacy.html"),"w").write(priv)
-    about = page("About","SiteToolGuide Network is operated by Jiangling He, based in Chongqing, China. SaaS tool reviews, comparisons and guides.","about.html",
-      """<h1>About SiteToolGuide Network</h1>
-<p><strong>SiteToolGuide Network is operated by Jiangling He, based in Chongqing, China.</strong></p>
-<p>We publish SaaS tool reviews, comparisons and guides covering AI, productivity, marketing and e-commerce tools, alongside English buyer's guides for construction measuring tools, safety gear and outdoor workwear (waterproof boots, headlamps, rain gear, insulated gloves) written from six years of civil site engineering experience on highway, bridge and building projects (planning, scheduling, site coordination and construction documentation).</p>
-<p>The operator also runs Amazon US and Amazon Japan stores and a Xianyu shop in China, so our e-commerce and tool coverage comes from day-to-day selling and site work, not from press releases.</p>
-<p>Method: manufacturer datasheets, published standards and vendor documentation checked at publication; clear disclosure of affiliate status; and no invented hands-on test claims.</p>
-<p class=\"meta\">Page last updated: 2026-12-18. Content guides are reviewed and date-stamped on each page.</p>\n<h2>Contact</h2>
+<p>Questions: contact the site editor at <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a>.</p>""")
+    open(os.path.join(OUT, "privacy.html"), "w").write(priv)
+    about = page("About", "SiteToolGuide is operated by Jiangling He, a civil site engineer in Chongqing, China: buyer's guides for measuring tools, safety gear and outdoor workwear.", "about.html",
+      f"""{breadcrumb([("Home", ""), ("About", None)])}
+<h1>About SiteToolGuide</h1>
+<p><strong>SiteToolGuide is operated by Jiangling He, based in Chongqing, China.</strong></p>
+<h2>Who writes this site</h2>
+<p>Jiangling He is a civil site engineer with six years of site experience in China: residential construction in Lanzhou (2020–2022), then highway and high-speed-rail projects with China Railway Fourth Bureau (2022–2026) across Weifang, Liangshan and Wuhan, progressing from site technician to engineering supervisor and planning &amp; scheduling supervisor. The work covered setting-out and measurement, construction documentation, progress planning, and coordination with owners and supervisors — the daily reality behind every guide on this site.</p>
+<p>He also operates e-commerce stores (Amazon US/Japan and a Xianyu shop in China), so product and retail coverage comes from day-to-day selling as well as site work, not from press releases.</p>
+<h2>What we publish</h2>
+<p>English buyer's guides in four categories: <a href="{BASE}/category-outdoor-workwear.html">outdoor &amp; workwear</a> (waterproof boots, rain gear, headlamps, winter layering), <a href="{BASE}/category-measuring-tools.html">measuring tools</a>, <a href="{BASE}/category-safety-gear.html">safety gear</a> and site tools — {len(ARTICLES)} guides and growing, each date-stamped and reviewed against manufacturer specifications and published standards.</p>
+<h2>How we work</h2>
+<p>Method: manufacturer datasheets, published standards and vendor documentation checked at publication; clear disclosure of affiliate status; and no invented hands-on test claims. Full detail in our <a href="{BASE}/editorial-policy.html">editorial policy</a>.</p>
+<p class="meta">Page last updated: {TODAY}. Content guides are reviewed and date-stamped on each page.</p>
+<h2>Contact</h2>
 <p>Operator: Jiangling He, Chongqing, China<br>
 Email: <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a><br>
 LinkedIn: <a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.com/in/jiangling-he-a23117440</a></p>
 <h2>Affiliate disclosure</h2>
-<p>Some links on this site are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Recommendations are based on documented specifications, standards and operating experience, not paid placement. See our full <a href="https://kkvlove.github.io/sitetoolguide/affiliate-disclosure.html">affiliate disclosure</a>.</p>""")
-    open(os.path.join(OUT,"about.html"),"w").write(about)
-    urls = [f"{BASE}/"] + [f"{BASE}/{a['slug']}.html" for a in ARTICLES] + [f"{BASE}/affiliate-disclosure.html",f"{BASE}/privacy.html",f"{BASE}/about.html"]
+<p>Some links on this site may become affiliate links once our accounts are approved. If you buy through them, we may earn a commission at no extra cost to you. Recommendations are based on documented specifications, standards and operating experience, not paid placement. See our full <a href="{BASE}/affiliate-disclosure.html">affiliate disclosure</a>.</p>""")
+    open(os.path.join(OUT, "about.html"), "w").write(about)
+    policy = page("Editorial Policy", "How SiteToolGuide researches, writes and updates buyer's guides: sources, standards, affiliate rules and corrections.", "editorial-policy.html",
+      f"""{breadcrumb([("Home", ""), ("Editorial Policy", None)])}
+<h1>Editorial Policy — How We Review</h1>
+<p class="meta">Last updated {TODAY} · Applies to every guide on SiteToolGuide</p>
+<h2>What kind of publisher we are</h2>
+<p>SiteToolGuide is a content and product-comparison publisher. We write buyer's guides for readers actively choosing measuring tools, safety gear and outdoor workwear. We do not run coupon, cashback, toolbar, incentivised-traffic or brand-term paid-search models.</p>
+<h2>Sources</h2>
+<ul>
+<li>Manufacturer datasheets and official product documentation for specifications.</li>
+<li>Published standards where they govern the category: ANSI/ISEA and ASTM (US), EN/ISO (EU), OSHA and NIOSH guidance for workplace hazards.</li>
+<li>The editor's six years of civil site engineering experience for use-case judgement: what breaks, what gets left in the cabin, what site rules actually require.</li>
+</ul>
+<h2>What we do not claim</h2>
+<p>We do not claim hands-on laboratory testing we have not performed, and we do not invent prices, sales figures, ratings or test results. Where a figure is manufacturer-rated (for example headlamp lumens or waterproof ratings), we say so and explain how to verify it. Product classes and example model lines are named so readers can check current specifications with the retailer or manufacturer before buying.</p>
+<h2>Affiliate links and independence</h2>
+<p>Once approved, some links may earn a commission through affiliate networks such as AvantLink, CJ Affiliate, Awin and Amazon Associates, at no extra cost to the reader. Until approval, links are placeholders and earn nothing. Commission never determines inclusion or ranking; we do not accept paid placement. Every guide carries a disclosure, and the full position is on our <a href="{BASE}/affiliate-disclosure.html">affiliate disclosure</a> page.</p>
+<h2>Updates and corrections</h2>
+<p>Guides are date-stamped and reviewed when standards, model lines or specifications change. If you spot an error — a wrong standard, an outdated specification, a broken link — email <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a> and we will check the source and correct the page.</p>
+<h2>Author</h2>
+<p>Guides are written by Jiangling He, civil site engineer. Background on the <a href="{BASE}/about.html">About page</a>.</p>""")
+    open(os.path.join(OUT, "editorial-policy.html"), "w").write(policy)
+    contact = page("Contact", "Contact SiteToolGuide: operator Jiangling He, Chongqing, China. Email yundianmiao@outlook.com.", "contact.html",
+      f"""{breadcrumb([("Home", ""), ("Contact", None)])}
+<h1>Contact SiteToolGuide</h1>
+<p>SiteToolGuide is operated by <strong>Jiangling He</strong>, a civil site engineer based in Chongqing, China.</p>
+<div class="card"><h3>Email</h3><p><a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a></p>
+<p>For corrections to guides, affiliate program questions, and merchant or network enquiries. We read every message; replies come from the operator directly.</p></div>
+<div class="card"><h3>Professional profile</h3><p>LinkedIn: <a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.com/in/jiangling-he-a23117440</a></p></div>
+<p>Before writing, you may find the answer in our <a href="{BASE}/editorial-policy.html">editorial policy</a> (how we review), <a href="{BASE}/affiliate-disclosure.html">affiliate disclosure</a> (how we earn), or <a href="{BASE}/about.html">About page</a> (who we are).</p>
+<p class="meta">Page last updated: {TODAY}.</p>""")
+    open(os.path.join(OUT, "contact.html"), "w").write(contact)
+    urls = ([f"{BASE}/"] + [f"{BASE}/category-{CAT_SLUGS[c]}.html" for c in cats]
+            + [f"{BASE}/{a['slug']}.html" for a in ARTICLES]
+            + [f"{BASE}/about.html", f"{BASE}/editorial-policy.html", f"{BASE}/contact.html",
+               f"{BASE}/affiliate-disclosure.html", f"{BASE}/privacy.html"])
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
          "".join(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n"
-    open(os.path.join(OUT,"sitemap.xml"),"w").write(sm)
-    open(os.path.join(OUT,"robots.txt"),"w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
-    print(f"built {len(ARTICLES)} articles, {len(urls)} urls -> {OUT}")
+    open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
+    open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
+    print(f"built {len(ARTICLES)} articles, {len(cats)} categories, {len(urls)} urls -> {OUT}")
 
 if __name__ == "__main__":
     main()
