@@ -11,9 +11,9 @@ import html, json, os, datetime
 
 BASE = "https://kkvlove.github.io/sitetoolguide"
 OUT = os.path.join(os.path.dirname(__file__), "site")
-TODAY = "2026-12-15"
+TODAY = "2026-12-18"
 SITE = "SiteToolGuide"
-TAG = "Construction measuring tools & safety gear, chosen by a site engineer"
+TAG = "Construction measuring tools, safety gear & outdoor workwear, chosen by a site engineer"
 
 # slug, title, category, intent keyword, description, intro, criteria(list), picks(list of dict), mistakes, faqs
 ARTICLES = [
@@ -269,6 +269,122 @@ ARTICLES = [
   mistakes=["Carrying measuring tools without marking tools — measurements that are not marked get re-measured.",
    "No calibration/check routine: verify laser and level against a known dimension monthly."],
   faqs=[("What should a new site engineer buy first?","Laser measure and a quality tape. Add a laser level matched to your work type next.")]),
+ dict(slug="best-waterproof-work-boots", cat="Outdoor & Workwear",
+  title="Best Waterproof Work Boots for Wet Sites and Outdoor Work (2026 Buyer's Guide)",
+  desc="Waterproof membranes, safety-toe standards, insulation and outsole grip compared for muddy sites, concrete pours and winter outdoor work.",
+  intro="Wet feet end a shift early: blisters, cold stress and lost grip all start with a boot that leaks. Site engineers, surveyors and outdoor crews need the same things hikers do — a real waterproof membrane, a sole that grips wet concrete and mud, and enough insulation for standing still in winter — plus, on most sites, a certified safety toe. This guide compares the boot classes that meet those requirements, using manufacturer specifications and safety standards checked in December 2026. We do not claim lab waterproof testing; we explain how to read the ratings so you can verify before you buy.",
+  criteria=["Waterproof construction: a named membrane (e.g. KEEN.DRY, Timberland PRO waterproof membrane, Gore-Tex) with sealed seams beats 'water-resistant' treated leather, which wets out in standing water.",
+   "Safety toe standard: ASTM F2413 (US) or EN ISO 20345 S3 (EU) for impact/compression; composite toes are lighter and do not conduct cold, steel toes are slimmer. Check your site rules — some sites ban soft-toe hikers outright.",
+   "Insulation: 200 g is a three-season boot; 400 g suits winter standing work; 600 g+ is for sub-zero stationary work and will overheat on active summer shifts.",
+   "Outsole: deep lugs for mud, siping/flat contact patches for wet concrete and steel. Oil- and slip-resistant ratings (ASTM F3445 / SRC) matter on decks and formwork.",
+   "Height and ankle support: 6-inch boots for general site work, 8-inch for uneven ground, brush and deep mud; a defined heel helps on ladders and rebar.",
+   "Fit with thick socks: try boots with the socks you will actually wear; waterproof membranes do not stretch like plain leather."],
+  picks=[
+   dict(name="KEEN Utility waterproof composite-toe class (e.g. Detroit XT / Cincinnati lines)", best="Best all-round site boot",
+    specs="ASTM F2413 composite toe · KEEN.DRY waterproof membrane · oil/slip-resistant outsole · 6 in height",
+    body="KEEN's wide toe box suits long shifts and thick socks, and the composite toe avoids the cold-bridge effect of steel in winter. Verify the exact model carries the waterproof membrane — KEEN sells near-identical non-waterproof versions."),
+   dict(name="Timberland PRO waterproof insulated class (e.g. Boondock / Pit Boss waterproof lines)", best="Best for cold, wet winter work",
+    specs="ASTM F2413 safety toe · waterproof membrane · 200–400 g insulation options · aggressive lug outsole",
+    body="Built for standing in mud and snow: insulation plus a deep-lug sole. Heavier than hiker-style boots, which is the trade for warmth and puncture resistance. Check insulation weight on the exact SKU before ordering."),
+   dict(name="Danner waterproof work-boot class (e.g. Quarry / Bull Run waterproof lines)", best="Best durability and rebuildable construction",
+    specs="Full-grain leather · Gore-Tex or Danner Dry membrane options · Vibram-class outsoles · safety-toe options",
+    body="Leather-and-welt construction that can be resoled, popular with crews who keep boots for years. Break-in is longer than synthetic boots; not every Danner work model is waterproof, so confirm the membrane on the product page."),
+   dict(name="Waterproof hiking-boot class (soft toe, e.g. KEEN Targhee / Merrell Moab waterproof lines)", best="Best for surveyors and inspectors where soft toe is allowed",
+    specs="Waterproof membrane · lighter trail outsole · no safety toe · better ankle mobility",
+    body="If your role allows soft-toe footwear — surveying, inspection, outdoor supervision — a waterproof hiker is lighter and more comfortable for walking distance. It is not a substitute for a safety toe where site rules require one.")],
+  mistakes=["Buying 'water-resistant' treated leather for standing-water work; it wets out within a shift.",
+   "Wearing summer-weight socks in insulated boots, then blaming the boot for cold feet; moisture management matters as much as insulation grams.",
+   "Drying waterproof boots on direct heat, which damages membranes and leather; air-dry with insoles removed."],
+  faqs=[("Composite toe or steel toe?","Composite is lighter and warmer in winter; steel is slimmer and often cheaper. Both must meet ASTM F2413 / EN ISO 20345 to count as safety footwear."),
+        ("How much insulation do I need?","200 g for wet three-season work, 400 g for winter standing work, 600 g+ only for stationary sub-zero work."),
+        ("Are waterproof hikers acceptable on site?","Only where site rules allow soft-toe footwear. Most construction sites require a certified safety toe.")]),
+ dict(slug="best-headlamps-night-work-camping", cat="Outdoor & Workwear",
+  title="Best Headlamps for Night Work, Site Inspections and Camping (2026 Buyer's Guide)",
+  desc="Lumens, beam distance, red-light modes, battery type and IP rating compared for night shifts, tunnels and campsites.",
+  intro="A headlamp is safety equipment on night pours, tunnel inspections and winter sites where daylight ends before the shift does — and the same lamp serves for camping and travel. The spec sheet traps are headline lumens that only hold for seconds, and battery claims measured on the dimmest mode. This guide compares the established headlamp classes using manufacturer-rated figures checked in December 2026, and explains which numbers to trust.",
+  criteria=["Usable lumens: 300–600 manufacturer-rated lumens covers site work and trails; check whether the top mode is a short 'burst' or sustained output.",
+   "Beam pattern: a flood beam for close work and reading drawings, a spot beam for distance; hybrid or adjustable-focus lamps cover both.",
+   "Red-light mode: preserves night vision and avoids blinding coworkers; essential for inspections and campsites, useless as a work light.",
+   "Battery: rechargeable (USB) for daily use, AAA backup compatibility for multi-day trips; check runtime at the medium mode you will actually use, not the lowest.",
+   "IP rating: IPX4 splash-proof is the minimum outdoors; IP67/IP68 survives immersion and heavy rain on site.",
+   "Hard-hat compatibility: strap clips or a helmet mount, and a tilt mechanism that holds angle when looking down at work."],
+  picks=[
+   dict(name="Petzl ACTIK CORE class", best="Best all-round rechargeable",
+    specs="~600 lm manufacturer-rated · rechargeable CORE battery, AAA-compatible · red mode · IPX4",
+    body="The hybrid battery is the selling point: recharge daily, drop in AAAs when travelling. Beam mixes flood and spot well for both site tasks and trails."),
+   dict(name="Black Diamond Spot class", best="Best value with strong feature set",
+    specs="~400 lm class · AAA or rechargeable options by version · red mode · IPX8 on current Spot models",
+    body="Waterproofing above its price class and a proper red mode. Confirm the exact version's battery type and IP rating, as Spot generations differ."),
+   dict(name="Coast / Fenix high-output class (e.g. Fenix HM65R)", best="Best for tunnels, inspections and distance",
+    specs="Dual-beam (spot + flood) · 1000+ lm burst class · metal body options · USB rechargeable",
+    body="When you need to light a tunnel heading, a facade or a long trail section, dual-beam high-output lamps earn their weight. Sustained output is lower than burst figures — read the runtime table, not the headline."),
+   dict(name="Budget AAA class (hardware-store headlamps)", best="Best backup / glovebox lamp",
+    specs="150–300 lm · AAA · basic tilt · splash resistant",
+    body="Fine as a spare in the truck or site cabin. Check for a lockout or recessed switch so it does not turn on inside a bag and arrive dead.")],
+  mistakes=["Trusting headline lumens without checking burst vs sustained output and the runtime at medium mode.",
+   "Buying a spot-only beam for close work; you will get a bright circle and dark surroundings.",
+   "Forgetting hard-hat fit: a strap that slides on a helmet gets left in the cabin."],
+  faqs=[("How many lumens do I need?","300–600 rated lumens for site work and camping; more only for distance inspection work."),
+        ("Rechargeable or AAA?","Rechargeable for daily use; hybrid lamps that also take AAA are best for travel and multi-day trips."),
+        ("Is red mode worth it?","Yes for night inspections and campsites — it preserves night vision and does not blind coworkers.")]),
+ dict(slug="best-rain-gear-outdoor-work", cat="Outdoor & Workwear",
+  title="Best Rain Gear for Outdoor Work: Jackets, Bibs and Hi-Vis Sets Compared (2026)",
+  desc="Waterproof ratings, breathability, hi-vis standards and bib vs pants compared for construction, utilities and outdoor crews.",
+  intro="Rain gear fails in two ways: it leaks, or it traps so much sweat that you are wet anyway. Outdoor crews also have a compliance layer hikers do not — hi-vis standards, and in some roles flame-resistance requirements that rule out standard synthetics. This guide compares rain-gear classes for site and outdoor work using manufacturer specifications and standards checked in December 2026.",
+  criteria=["Waterproof rating: 10,000 mm water column is the practical floor for all-day rain; taped/sealed seams matter more than the headline number. EN 343 rates rain protection classes in the EU.",
+   "Breathability: pit zips and venting beat membrane claims for physical work; a fully sealed PVC suit keeps rain out and sweat in.",
+   "Hi-vis compliance: ANSI/ISEA 107 (US) or EN ISO 20471 (EU) class ratings if you work near traffic or plant; check whether the rating survives with the jacket open or hood down.",
+   "Bibs vs pants: bib overalls keep the waist sealed when bending and kneeling; pants are cooler and easier to remove. For concrete and groundworks, bibs win.",
+   "Hood and cuffs: a hood that fits over a hard hat (or a helmet-compatible cut), storm flaps over zips, and adjustable cuffs that seal over gloves.",
+   "Flame resistance: standard polyester/PVC rain gear melts; if your site requires FR, buy FR-rated rainwear specifically — do not improvise."],
+  picks=[
+   dict(name="Helly Hansen Workwear rain-set class", best="Best professional site rain gear",
+    specs="EN 343 rain classes · EN ISO 20471 hi-vis options · taped seams · bib and jacket sets",
+    body="Workwear-specific cuts: hard-hat hoods, reinforced knees and hi-vis options that keep their class rating. The reference point for professional rain sets in northern Europe and offshore work."),
+   dict(name="Grundéns Neptune / commercial fishing class", best="Best for standing water and washdown work",
+    specs="PVC-coated, fully waterproof · bib overalls · heavy-duty construction",
+    body="Borrowed from commercial fishing: essentially impermeable and hose-cleanable, at the cost of breathability. Right for concrete washout, pressure washing and standing in water; wrong for high-exertion work."),
+   dict(name="Carhartt Storm Defender / workwear shell class", best="Best breathable work jacket",
+    specs="Waterproof-breathable membrane · taped seams · workwear pockets and durability",
+    body="For crews who move all day and need breathability with workwear durability. Confirm hi-vis class separately if your site requires it — not every colourway is rated."),
+   dict(name="Frogg Toggs / lightweight packable class", best="Best emergency and travel set",
+    specs="Lightweight nonwoven/polypropylene · packs small · low cost",
+    body="Keep a set in the truck for unexpected rain and site visits. Durability is limited around rebar, formwork and abrasion — it is a backup, not daily-issue gear.")],
+  mistakes=["Buying a hiking shell for site work and discovering it has no hi-vis rating and tears on formwork.",
+   "Ignoring seam taping: an untaped 'waterproof' jacket leaks at every stitch line in sustained rain.",
+   "Wearing standard synthetic rain gear where flame-resistant clothing is required."],
+  faqs=[("Bibs or rain pants?","Bibs for groundworks, concrete and kneeling work; pants for mobility and warm weather."),
+        ("What waterproof rating is enough?","Around 10,000 mm with taped seams for all-day rain; seam construction matters as much as the number."),
+        ("Do I need hi-vis rain gear?","If you work near traffic or moving plant, yes — look for ANSI/ISEA 107 or EN ISO 20471 class ratings.")]),
+ dict(slug="best-insulated-work-gloves-winter", cat="Outdoor & Workwear",
+  title="Best Insulated Work Gloves for Winter Sites and Outdoor Work (2026 Buyer's Guide)",
+  desc="Insulation, waterproofing, dexterity and grip compared for rebar, formwork, utilities and cold-weather outdoor work.",
+  intro="Winter gloves are a trade-off triangle: warmth, waterproofing and dexterity — push one corner and the others suffer. The right choice depends on whether you handle wet rebar, dry materials, or tools that need fingertip feel, and on how cold 'winter' actually is on your site. This guide compares insulated glove classes using manufacturer specifications and cold-protection standards checked in December 2026.",
+  criteria=["Insulation type: Thinsulate-style synthetic fill (40 g light, 100 g+ serious cold) vs fleece lining; check whether insulation covers the palm or only the back of the hand — palm insulation kills grip feel.",
+   "Waterproofing: a membrane liner keeps meltwater and wet concrete out; treated leather alone wets through. EN 511 rates cold protection; EN 388 rates mechanical risks (abrasion, cut, tear, puncture).",
+   "Dexterity: pre-curved fingers and thinner palm materials for handling fixings, ties and instruments; bulky ski-style gloves fail at every small task.",
+   "Grip: textured palm coatings (latex, nitrile, silicone print) for wet steel and timber; smooth leather grips poorly when wet.",
+   "Cuff: gauntlet cuffs seal over jacket sleeves against snow and debris; knit wrist cuffs are warmer at the wrist but let debris in.",
+   "Cut resistance where needed: ANSI/ISEA 105 cut levels if you handle sheet metal, tie wire or sharp aggregate in winter."],
+  picks=[
+   dict(name="Kinco Hydroflector / insulated leather class", best="Best value for wet, cold manual work",
+    specs="Leather palm · waterproof treatment/membrane options · thermal lining · gauntlet options",
+    body="A long-standing crew favourite for wet cold work: leather durability with insulation at a working price. Verify the exact model is the waterproof version — Kinco sells similar non-waterproof gloves."),
+   dict(name="Mechanix Wear ColdWork class", best="Best dexterity in the cold",
+    specs="Synthetic palm · insulated back · touchscreen-capable fingertips on some models · close fit",
+    body="For instrument work, fixings and tool handling where feel matters. Less insulation than gauntlet gloves, so pair with liner gloves in deep cold."),
+   dict(name="Carhartt insulated work-glove class", best="Best general winter site glove",
+    specs="Thinsulate-style insulation options · waterproof membrane options · reinforced palm",
+    body="Balanced warmth, durability and availability in workwear sizes. Check insulation weight and membrane on the exact model; the range spans light to heavy winter."),
+   dict(name="Wells Lamont HydraHyde / insulated leather class", best="Best for dry cold and abrasion",
+    specs="Water-resistant treated leather · thermal lining · traditional work-glove cut",
+    body="Treated leather sheds light moisture and resists abrasion well for timber, block and general handling. For sustained wet work, step up to a membrane glove.")],
+  mistakes=["Buying ski gloves for site work: warm, but no abrasion or cut protection and poor grip on steel.",
+   "Choosing maximum insulation for active work, then sweating through the lining by mid-morning.",
+   "Ignoring cuff design: snow and concrete slurry enter at the wrist, not through the palm."],
+  faqs=[("How warm is warm enough?","40 g insulation for cool wet work, 100 g+ for stationary winter work; active crews need less than they expect."),
+        ("Waterproof or water-resistant?","Membrane waterproof for wet concrete, snow and rain; treated leather only for dry cold."),
+        ("Can I keep dexterity in winter gloves?","Yes with pre-curved, thinner-palm designs and liner gloves for the coldest tasks; bulky gauntlets trade feel for warmth.")]),
 ]
 
 CSS = """*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#17202a;line-height:1.65;background:#fff}
@@ -306,7 +422,7 @@ def article_html(a):
     rows = "".join(f"<tr><td>{html.escape(p['name'])}</td><td>{html.escape(p['best'])}</td><td>{html.escape(p['specs'])}</td></tr>" for p in a["picks"])
     body = f"""<p class="meta">{a['cat']} · Updated {TODAY} · By a civil site engineer (6 years highway, bridge & building sites)</p>
 <h1>{html.escape(a['title'])}</h1>
-<div class="disclosure"><strong>Affiliate disclosure:</strong> This page may contain affiliate links once our CJ / Awin / Amazon Associates accounts are approved. Until then, links are placeholders and earn nothing. Recommendations are based on manufacturer specs and site experience, not paid placement. See <a href="{BASE}/affiliate-disclosure.html">full disclosure</a>.</div>
+<div class="disclosure"><strong>Affiliate disclosure:</strong> This page may contain affiliate links once our CJ / Awin / Amazon Associates / AvantLink accounts are approved. Until then, links are placeholders and earn nothing. Recommendations are based on manufacturer specs and site experience, not paid placement. See <a href="{BASE}/affiliate-disclosure.html">full disclosure</a>.</div>
 <p>{html.escape(a['intro'])}</p>
 <h2>Quick comparison</h2><table><tr><th>Pick</th><th>Best for</th><th>Key specs</th></tr>{rows}</table>
 <h2>How to choose</h2><ul>{crit}</ul>
@@ -321,30 +437,36 @@ def article_html(a):
 def main():
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT,"style.css"),"w") as f: f.write(CSS)
-    cards = "".join(f"""<div class="card"><p class="meta">{a['cat']}</p><h3><a href="{BASE}/{a['slug']}.html">{html.escape(a['title'])}</a></h3><p>{html.escape(a['desc'])}</p></div>""" for a in ARTICLES)
-    home = page("Construction Measuring Tools & Safety Gear Guides",
-        "Buyer's guides for laser measures, laser levels, tape measures and construction safety gear, written from 6 years of site engineering experience.",
-        "", f"<h1>Construction measuring tools & safety gear, chosen on site — not in a lab</h1><p>{TAG}. Every guide states its method, checks manufacturer specs and standards, and discloses affiliate status. No paid placements, no invented test results.</p>{cards}")
+    cats = []
+    for a in ARTICLES:
+        if a['cat'] not in cats: cats.append(a['cat'])
+    sections = ""
+    for c in cats:
+        cards = "".join(f"""<div class="card"><p class="meta">{a['cat']}</p><h3><a href="{BASE}/{a['slug']}.html">{html.escape(a['title'])}</a></h3><p>{html.escape(a['desc'])}</p></div>""" for a in ARTICLES if a['cat'] == c)
+        sections += f"<h2>{html.escape(c)}</h2>{cards}"
+    home = page("Construction Measuring Tools, Safety Gear & Outdoor Workwear Guides",
+        "Buyer's guides for laser measures, laser levels, tape measures, construction safety gear and outdoor workwear (waterproof boots, headlamps, rain gear, winter gloves), written from 6 years of site engineering experience.",
+        "", f"<h1>Construction measuring tools, safety gear & outdoor workwear, chosen on site — not in a lab</h1><p>{TAG}. Every guide states its method, checks manufacturer specs and standards, and discloses affiliate status. No paid placements, no invented test results. Updated {TODAY}.</p><p>Our outdoor & workwear guides cover the gear site crews actually wear in bad weather: waterproof work boots, headlamps for night work, rain gear and insulated winter gloves — the same categories outdoor and workwear retailers stock, reviewed from a site engineer's perspective.</p>{sections}")
     open(os.path.join(OUT,"index.html"),"w").write(home)
     for a in ARTICLES:
         open(os.path.join(OUT,a["slug"]+".html"),"w").write(article_html(a))
     disc = page("Affiliate Disclosure","How SiteToolGuide earns money and how recommendations are made.","affiliate-disclosure.html",
-      """<h1>Affiliate Disclosure</h1><p>SiteToolGuide is a reader-supported buyer's guide. Once approved, we may earn a commission through CJ Affiliate, Awin and the Amazon Associates Program when you buy through links on this site, at no extra cost to you.</p>
-<p><strong>Current status (2026-12-15):</strong> affiliate accounts are not yet approved. Links marked as placeholders earn nothing and will be replaced only after approval.</p>
+      """<h1>Affiliate Disclosure</h1><p>SiteToolGuide is a reader-supported buyer's guide. Once approved, we may earn a commission through CJ Affiliate, Awin, AvantLink and the Amazon Associates Program when you buy through links on this site, at no extra cost to you.</p>
+<p><strong>Current status (2026-12-18):</strong> affiliate accounts are not yet approved. Links marked as placeholders earn nothing and will be replaced only after approval.</p>
 <p>Recommendations are based on manufacturer specifications, published standards (ANSI/ISEA, OSHA, NIOSH) and the editor's construction site experience. We do not accept payment for placement or ranking, and we do not claim hands-on lab testing we have not performed.</p>""")
     open(os.path.join(OUT,"affiliate-disclosure.html"),"w").write(disc)
     priv = page("Privacy Policy","What data SiteToolGuide collects (almost none).","privacy.html",
       """<h1>Privacy Policy</h1><p>This is a static website. We do not run accounts, comments, or contact forms, and we do not sell personal data.</p>
 <p>Our hosting provider may log standard server data (IP address, browser type, pages visited) for security and operations. If we add analytics or affiliate links in future, this page will be updated before they go live, and affiliate networks may set cookies to attribute purchases.</p>
-<p>Questions: contact the site editor via the GitHub repository issues page.</p>""")
+<p>Questions: contact the site editor at yundianmiao@outlook.com.</p>""")
     open(os.path.join(OUT,"privacy.html"),"w").write(priv)
     about = page("About","SiteToolGuide Network is operated by Jiangling He, based in Chongqing, China. SaaS tool reviews, comparisons and guides.","about.html",
       """<h1>About SiteToolGuide Network</h1>
 <p><strong>SiteToolGuide Network is operated by Jiangling He, based in Chongqing, China.</strong></p>
-<p>We publish SaaS tool reviews, comparisons and guides covering AI, productivity, marketing and e-commerce tools, alongside English buyer's guides for construction measuring tools and safety gear written from six years of civil site engineering experience on highway, bridge and building projects (planning, scheduling, site coordination and construction documentation).</p>
+<p>We publish SaaS tool reviews, comparisons and guides covering AI, productivity, marketing and e-commerce tools, alongside English buyer's guides for construction measuring tools, safety gear and outdoor workwear (waterproof boots, headlamps, rain gear, insulated gloves) written from six years of civil site engineering experience on highway, bridge and building projects (planning, scheduling, site coordination and construction documentation).</p>
 <p>The operator also runs Amazon US and Amazon Japan stores and a Xianyu shop in China, so our e-commerce and tool coverage comes from day-to-day selling and site work, not from press releases.</p>
 <p>Method: manufacturer datasheets, published standards and vendor documentation checked at publication; clear disclosure of affiliate status; and no invented hands-on test claims.</p>
-<h2>Contact</h2>
+<p class=\"meta\">Page last updated: 2026-12-18. Content guides are reviewed and date-stamped on each page.</p>\n<h2>Contact</h2>
 <p>Operator: Jiangling He, Chongqing, China<br>
 Email: <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a><br>
 LinkedIn: <a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.com/in/jiangling-he-a23117440</a></p>
