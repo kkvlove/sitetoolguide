@@ -615,6 +615,7 @@ CAT_INTRO = {
 NAV = [("Home", ""), ("Outdoor & Workwear", "category-outdoor-workwear.html"),
        ("Measuring Tools", "category-measuring-tools.html"), ("Safety Gear", "category-safety-gear.html"),
        ("About", "about.html"), ("Editorial Policy", "editorial-policy.html"),
+       ("Partner With Us", "partner-with-us.html"),
        ("Contact", "contact.html"), ("Affiliate Disclosure", "affiliate-disclosure.html")]
 
 def page(title, desc, path, body, schema=None, og_type="article"):
@@ -631,12 +632,12 @@ def page(title, desc, path, body, schema=None, og_type="article"):
 <link rel="canonical" href="{canon}">
 <meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:type" content="{og_type}"><meta property="og:url" content="{canon}"><meta property="og:site_name" content="{SITE}">
-<meta name="twitter:card" content="summary"><meta name="robots" content="index,follow">
+<meta name="twitter:card" content="summary"><meta name="robots" content="index,follow"><meta name="msvalidate.01" content="5FA2BAF957CDC9B54AD197EFB39D8137" />
 <link rel="stylesheet" href="{BASE}/style.css">{ld}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9358198500312097" crossorigin="anonymous"></script></head><body>
 <header><a class="brand" href="{BASE}/">{SITE}</a><div class="tagline">{TAG}</div><nav>{nav}</nav></header>
 <main>{body}</main>
 <footer>{SITE} — {TAG}.<br>Operated by Jiangling He, Chongqing, China · <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a><br>
-<a href="{BASE}/about.html">About</a> · <a href="{BASE}/editorial-policy.html">Editorial Policy</a> · <a href="{BASE}/contact.html">Contact</a> · <a href="{BASE}/affiliate-disclosure.html">Affiliate Disclosure</a> · <a href="{BASE}/privacy.html">Privacy</a><br>
+<a href="{BASE}/about.html">About</a> · <a href="{BASE}/editorial-policy.html">Editorial Policy</a> · <a href="{BASE}/partner-with-us.html">Partner With Us</a> · <a href="{BASE}/contact.html">Contact</a> · <a href="{BASE}/affiliate-disclosure.html">Affiliate Disclosure</a> · <a href="{BASE}/privacy.html">Privacy</a><br>
 Prices and specs change; verify with the retailer/manufacturer before buying.</footer>
 </body></html>"""
 
@@ -754,7 +755,7 @@ def main():
         open(os.path.join(OUT, f"category-{CAT_SLUGS[c]}.html"), "w").write(category_html(c))
     disc = page("Affiliate Disclosure", "How SiteToolGuide earns money and how recommendations are made.", "affiliate-disclosure.html",
       f"""{breadcrumb([("Home", ""), ("Affiliate Disclosure", None)])}
-<h1>Affiliate Disclosure</h1><p>SiteToolGuide is a reader-supported buyer's guide. Once approved, we may earn a commission through AvantLink, CJ Affiliate, Awin and the Amazon Associates Program when you buy through links on this site, at no extra cost to you.</p>
+<h1>Affiliate Disclosure</h1><p>SiteToolGuide is a reader-supported buyer's guide. Once approved, we may earn a commission through PartnerStack, AvantLink, CJ Affiliate, Awin and the Amazon Associates Program when you buy through links on this site, at no extra cost to you.</p>
 <p><strong>Current status ({TODAY}):</strong> affiliate accounts are not yet approved. Links marked as placeholders earn nothing and will be replaced only after approval.</p>
 <p>Recommendations are based on manufacturer specifications, published standards (ANSI/ISEA, ASTM, EN/ISO, OSHA, NIOSH) and the editor's construction site experience. We do not accept payment for placement or ranking, and we do not claim hands-on lab testing we have not performed. See our <a href="{BASE}/editorial-policy.html">editorial policy</a>.</p>""")
     open(os.path.join(OUT, "affiliate-disclosure.html"), "w").write(disc)
@@ -798,7 +799,7 @@ LinkedIn: <a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.
 <h2>What we do not claim</h2>
 <p>We do not claim hands-on laboratory testing we have not performed, and we do not invent prices, sales figures, ratings or test results. Where a figure is manufacturer-rated (for example headlamp lumens or waterproof ratings), we say so and explain how to verify it. Product classes and example model lines are named so readers can check current specifications with the retailer or manufacturer before buying.</p>
 <h2>Affiliate links and independence</h2>
-<p>Once approved, some links may earn a commission through affiliate networks such as AvantLink, CJ Affiliate, Awin and Amazon Associates, at no extra cost to the reader. Until approval, links are placeholders and earn nothing. Commission never determines inclusion or ranking; we do not accept paid placement. Every guide carries a disclosure, and the full position is on our <a href="{BASE}/affiliate-disclosure.html">affiliate disclosure</a> page.</p>
+<p>Once approved, some links may earn a commission through affiliate networks such as PartnerStack, AvantLink, CJ Affiliate, Awin and Amazon Associates, at no extra cost to the reader. Until approval, links are placeholders and earn nothing. Commission never determines inclusion or ranking; we do not accept paid placement. Every guide carries a disclosure, and the full position is on our <a href="{BASE}/affiliate-disclosure.html">affiliate disclosure</a> page.</p>
 <h2>Updates and corrections</h2>
 <p>Guides are date-stamped and reviewed when standards, model lines or specifications change. If you spot an error — a wrong standard, an outdated specification, a broken link — email <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a> and we will check the source and correct the page.</p>
 <h2>Author</h2>
@@ -814,9 +815,49 @@ LinkedIn: <a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.
 <p>Before writing, you may find the answer in our <a href="{BASE}/editorial-policy.html">editorial policy</a> (how we review), <a href="{BASE}/affiliate-disclosure.html">affiliate disclosure</a> (how we earn), or <a href="{BASE}/about.html">About page</a> (who we are).</p>
 <p class="meta">Page last updated: {TODAY}.</p>""")
     open(os.path.join(OUT, "contact.html"), "w").write(contact)
+    partner = page("Partner With Us", "SiteToolGuide business model, audience, content categories and promotion strategy for affiliate networks and merchants: content/comparison publishing, SEO, Pinterest, Quora and short video, with full disclosure and no coupon, cashback or brand-term bidding.", "partner-with-us.html",
+      f"""{breadcrumb([("Home", ""), ("Partner With Us", None)])}
+<h1>Partner With Us — Business &amp; Promotion Strategy</h1>
+<p class="meta">Last updated {TODAY} · Operator: Jiangling He, Chongqing, China · Contact: <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a></p>
+<h2>What SiteToolGuide is</h2>
+<p>SiteToolGuide is an English-language <strong>content and product-comparison publisher</strong> for people choosing construction measuring tools, safety gear and outdoor workwear. It is operated by Jiangling He, a civil site engineer with six years on residential, highway and high-speed-rail sites in China (Lanzhou, Weifang, Liangshan and Wuhan), progressing from site technician to engineering supervisor and planning &amp; scheduling supervisor. He also operates e-commerce stores, so coverage is informed by both site practice and day-to-day retail operations.</p>
+<p>The site currently publishes <strong>{len(ARTICLES)} buyer's guides</strong> across four categories: <a href="{BASE}/category-outdoor-workwear.html">outdoor &amp; workwear</a> (waterproof work boots, rain gear, headlamps, winter gloves, thermal base layers, work pants, packs and layering systems), <a href="{BASE}/category-measuring-tools.html">measuring tools</a> (laser distance measurers, laser levels, tape measures, angle finders), <a href="{BASE}/category-safety-gear.html">safety gear</a> (eye, hearing, respiratory, hand and knee protection) and site tools. Every guide is date-stamped, states its method, compares documented specifications, explains the governing standards (ANSI/ISEA, ASTM, EN/ISO, OSHA, NIOSH where relevant), lists common buying mistakes and answers reader FAQs.</p>
+<h2>Business model</h2>
+<ul>
+<li><strong>Affiliate content/comparison:</strong> once approved by a network or merchant, relevant guides link to the merchant's product or category pages. We may earn a commission at no extra cost to the reader. Until approval, links are clearly marked placeholders and earn nothing.</li>
+<li><strong>Reader-first ranking:</strong> inclusion and ranking are based on documented specifications, standards fit and site use cases. We do not accept paid placement, and commission does not buy a higher ranking.</li>
+<li><strong>What we do not do:</strong> no coupon or voucher aggregation, no cashback, no toolbar or browser-extension traffic, no incentivised clicks, no pop-unders, no brand-term paid search, no trademark bidding, no doorway pages, no copied merchant copy, and no invented hands-on test results, prices, ratings or sales figures.</li>
+<li><strong>Disclosure:</strong> every guide carries an affiliate disclosure, with the full position on our <a href="{BASE}/affiliate-disclosure.html">affiliate disclosure</a> page and method on our <a href="{BASE}/editorial-policy.html">editorial policy</a> page. Social and video posts that contain affiliate links will disclose the relationship in the post itself.</li>
+</ul>
+<h2>Audience and merchant fit</h2>
+<p>Our target readers are site engineers, foremen, tradespeople, outdoor crews and serious DIY buyers who search with purchase intent — “best waterproof work boots”, “composite toe vs steel toe”, “how to choose a laser level” — and need standards explained in plain language before they buy. That makes the site a natural fit for:</p>
+<ul>
+<li>Outdoor and workwear retailers (boots, rain gear, headlamps, gloves, base layers, packs);</li>
+<li>Tool and measuring-instrument brands and retailers;</li>
+<li>PPE and safety-equipment merchants;</li>
+<li>Construction and field-service software that site teams genuinely use — scheduling, documentation, measurement and inspection tools — covered only where we can explain the workflow from site experience and link it honestly to a guide.</li>
+</ul>
+<p>We would rather start with a small number of well-matched programs, place links only where the product genuinely belongs in the comparison, and prove quality before expanding. If a merchant's range does not fit a guide, we will not force it in.</p>
+<h2>Promotion strategy</h2>
+<h3>1. Search (primary channel)</h3>
+<p>Each guide targets a real buying question, with a comparison table, selection criteria, standards explanation, mistakes to avoid and FAQs. Category pages and related-guide internal links keep readers moving between the shortlist and the detail. The sitemap is submitted to Google Search Console and Bing Webmaster Tools, new and updated URLs are pushed via IndexNow, and pages carry canonical URLs, Open Graph/Twitter metadata and Article/FAQ/Breadcrumb structured data. The next content phase adds problem-led long-tail guides (for example what IP ratings mean, composite vs steel toe trade-offs, and winter layering checklists) that link back into the main comparison guides.</p>
+<h3>2. Pinterest</h3>
+<p>Outdoor workwear is a visual, searchable category on Pinterest. We publish vertical Pins for the workwear and gear guides (boots, rain gear, headlamps, layering), organised into Outdoor Workwear and Site Tools boards, each linking to the full guide with affiliate disclosure where a link is monetised. Posting is manual and paced — quality over volume, no automated spam.</p>
+<h3>3. Quora and community answers</h3>
+<p>We answer genuine buying questions (for example which boot toe type suits cold sites) with a self-contained, useful answer based on standards and site experience, linking to the full guide only where it adds detail and disclosing any affiliate relationship. In forums such as construction and tools communities, we participate as a practitioner first and follow each community's self-promotion rules — no link dropping.</p>
+<h3>4. Short video</h3>
+<p>Planned 60-second explainers turn one standard per video into plain language — IP65, safety-toe classes, headlamp lumens, rain-gear waterproof ratings, winter layering — with the description linking to the matching guide and disclosing affiliate links. Video is a discovery channel; the guide remains the comparison and conversion page.</p>
+<h3>5. Professional profile</h3>
+<p>The operator's LinkedIn profile (<a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.com/in/jiangling-he-a23117440</a>) identifies him as the site operator, so networks and merchants can verify a real person with a relevant professional background behind the site.</p>
+<h2>Honest status and 90-day plan</h2>
+<p>SiteToolGuide launched in December 2026 and is a new site: traffic is currently minimal and we do not claim otherwise. The first 90 days are for indexing, content depth and channel setup — Search Console and Bing verification and sitemap submission are done, IndexNow is live, and the content plan above is being executed guide by guide. We review search impressions and clicks at day 30, 60 and 90; if a channel produces nothing, we fix indexing and content first rather than buying traffic. We do not buy traffic, links or engagement at any stage.</p>
+<h2>What we ask of partners</h2>
+<p>A fair trial with a small set of well-matched programs, clear brand and linking rules, and feedback if a placement or claim needs correcting — we correct pages promptly when a specification or standard changes. In return we offer relevant, disclosed, standards-based content written by a practitioner, no brand-term bidding, no coupon or cashback cannibalisation, and a named operator who answers email directly.</p>
+<p><strong>Contact:</strong> Jiangling He · <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a> · Chongqing, China · <a href="https://www.linkedin.com/in/jiangling-he-a23117440">LinkedIn</a></p>""")
+    open(os.path.join(OUT, "partner-with-us.html"), "w").write(partner)
     urls = ([f"{BASE}/"] + [f"{BASE}/category-{CAT_SLUGS[c]}.html" for c in cats]
             + [f"{BASE}/{a['slug']}.html" for a in ARTICLES]
-            + [f"{BASE}/about.html", f"{BASE}/editorial-policy.html", f"{BASE}/contact.html",
+            + [f"{BASE}/about.html", f"{BASE}/editorial-policy.html", f"{BASE}/partner-with-us.html", f"{BASE}/contact.html",
                f"{BASE}/affiliate-disclosure.html", f"{BASE}/privacy.html"])
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
          "".join(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n"
