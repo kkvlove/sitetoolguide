@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cra Readiness Claude Skill — Install &amp; Usage Guide</title><meta name="description" content="Cra Readiness is a Claude skill for development. Use when a company that sells software, connected devices or firmware in the EU asks whether the Cyber Resilien">
+<link rel="canonical" href="https://kkvlove.github.io/sitetoolguide/claude-skills/skills/cra-readiness.html">
+<meta property="og:title" content="Cra Readiness Claude Skill — Install &amp; Usage Guide"><meta property="og:description" content="Cra Readiness is a Claude skill for development. Use when a company that sells software, connected devices or firmware in the EU asks whether the Cyber Resilien">
+<meta property="og:type" content="website"><meta name="author" content="Adrian He">
+<style>
+:root{--bg:#faf9f7;--card:#fff;--text:#1c1a17;--muted:#6b665e;--line:#e7e2da;--accent:#c15f3c;--accent-soft:#f7e8e1;--chip:#f1ede6}
+@media(prefers-color-scheme:dark){:root{--bg:#171512;--card:#211e1a;--text:#ece7df;--muted:#a39a8d;--line:#37322b;--accent:#e08a63;--accent-soft:#3a2a22;--chip:#2b2721}}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);padding:16px 0}header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:20px;color:var(--text)}.logo span{color:var(--accent)}
+nav a{margin-left:18px;color:var(--muted);font-size:15px}
+.hero{padding:56px 0 28px;text-align:center}.hero h1{font-size:clamp(30px,5vw,46px);margin:0 0 12px;line-height:1.15}
+.hero p{color:var(--muted);max-width:640px;margin:0 auto 26px;font-size:17px}
+.search{width:100%;max-width:560px;padding:14px 18px;font-size:16px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--text)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:22px 0 6px}
+.chip{background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;padding:26px 0 50px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-size:17px}.card h3 a{color:var(--text)}
+.card p{margin:0;color:var(--muted);font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.meta{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.badge{background:var(--accent-soft);color:var(--accent);border-radius:6px;padding:2px 8px;font-weight:600}
+main{padding:34px 0 56px}.crumb{color:var(--muted);font-size:14px;margin-bottom:14px}
+h1.page{font-size:clamp(26px,4vw,38px);margin:0 0 10px;line-height:1.2}
+.lede{font-size:17px;color:var(--muted);max-width:760px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:22px 0}
+.panel h2{margin-top:0;font-size:20px}code{background:var(--chip);padding:2px 7px;border-radius:6px;font-size:14px;word-break:break-all}
+pre{background:var(--chip);padding:14px;border-radius:10px;overflow-x:auto}pre code{background:none;padding:0}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:11px 20px;border-radius:10px;font-weight:600}
+.btn:hover{text-decoration:none;opacity:.92}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px}
+footer a{color:var(--muted);margin-right:16px}
+.count{color:var(--muted);text-align:center;font-size:14px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}nav a{margin-left:12px}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cra Readiness Claude Skill", "applicationCategory": "Development", "description": "Use when a company that sells software, connected devices or firmware in the EU asks whether the Cyber Resilience Act (CRA, Regulation 2024/2847) applies, has to report an actively exploited vulnerability or security incident under Article 14 (24h/72h deadlines, ENISA Single Reporting Platform), mus", "url": "https://kkvlove.github.io/sitetoolguide/claude-skills/skills/cra-readiness.html", "author": {"@type": "Person", "name": "Adrian He"}}</script></head><body>
+<header><div class="wrap"><a class="logo" href="https://kkvlove.github.io/sitetoolguide/claude-skills/">Claude<span>Skills</span> Directory</a>
+<nav><a href="https://kkvlove.github.io/sitetoolguide/claude-skills/">Browse</a><a href="https://kkvlove.github.io/sitetoolguide/claude-skills/categories.html">Categories</a><a href="https://kkvlove.github.io/sitetoolguide/claude-skills/submit.html">Submit a Skill</a><a href="https://kkvlove.github.io/sitetoolguide/claude-skills/about.html">About</a></nav></div></header>
+<main><div class="wrap">
+<div class="crumb"><a href="https://kkvlove.github.io/sitetoolguide/claude-skills/">Home</a> / <a href="https://kkvlove.github.io/sitetoolguide/claude-skills/category/development.html">Development</a> / Cra Readiness</div>
+<h1 class="page">Cra Readiness — Claude Skill</h1>
+<p class="lede">Use when a company that sells software, connected devices or firmware in the EU asks whether the Cyber Resilience Act (CRA, Regulation 2024/2847) applies, has to report an actively exploited vulnerability or security incident under Article 14 (24h/72h deadlines, ENISA Single Reporting Platform), must classify products as important or critical, pick a conformity route or support period, check an SBOM, or get to CE marking by December 2027.</p>
+<div class="meta"><span class="badge">Development</span><span>Source: alirezarezvani/claude-skills</span><span>★ 31k on GitHub</span></div>
+<div class="panel"><h2>What this skill does</h2><p>Use when a company that sells software, connected devices or firmware in the EU asks whether the Cyber Resilience Act (CRA, Regulation 2024/2847) applies, has to report an actively exploited vulnerability or security incident under Article 14 (24h/72h deadlines, ENISA Single Reporting Platform), must classify products as important or critical, pick a conformity route or support period, check an SBOM, or get to CE marking by December 2027. Four deterministic scripts with cited articles.</p>
+<p style="color:var(--muted);font-size:14px">Description above is the public metadata from the skill's SKILL.md in its source repository. Full instructions live in the original project — always review a skill before installing it.</p></div>
+<div class="panel"><h2>How to install</h2>
+<p>Claude Skills are folders containing a <code>SKILL.md</code> file. To use this one:</p>
+<ol><li>Open the source repository and download or clone it.</li>
+<li>Copy the <code>cra-readiness</code> skill folder into <code>~/.claude/skills/</code> (personal) or your project's <code>.claude/skills/</code> folder.</li>
+<li>Restart Claude Code / Claude and invoke it by describing the task — Claude loads the skill when it matches.</li></ol>
+<p><a class="btn" href="https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/cra-readiness/skills/cra-readiness" rel="noopener">View source on GitHub →</a></p></div>
+<div class="panel"><h2>Related Development skills</h2><ul><li><a href="https://kkvlove.github.io/sitetoolguide/claude-skills/skills/agent-decision-receipts.html">Agent Decision Receipts Claude skill</a></li><li><a href="https://kkvlove.github.io/sitetoolguide/claude-skills/skills/agent-regression-evals.html">Agent Regression Evals Claude skill</a></li><li><a href="https://kkvlove.github.io/sitetoolguide/claude-skills/skills/agent-run-forensics.html">Agent Run Forensics Claude skill</a></li><li><a href="https://kkvlove.github.io/sitetoolguide/claude-skills/skills/api-test-suite-builder.html">API Test Suite Builder Claude skill</a></li><li><a href="https://kkvlove.github.io/sitetoolguide/claude-skills/skills/board.html">Board Claude skill</a></li><li><a href="https://kkvlove.github.io/sitetoolguide/claude-skills/skills/boost-asio-pro.html">Boost Asio Pro Claude skill</a></li></ul></div>
+</div></main>
+<footer><div class="wrap">Curated by Adrian He. Skill names and descriptions are public metadata from their source repositories; each listing links back to the original project.
+<br><a href="https://kkvlove.github.io/sitetoolguide/claude-skills/about.html">About</a><a href="https://kkvlove.github.io/sitetoolguide/claude-skills/privacy.html">Privacy</a><a href="https://kkvlove.github.io/sitetoolguide/claude-skills/affiliate-disclosure.html">Affiliate Disclosure</a><a href="https://kkvlove.github.io/sitetoolguide/claude-skills/submit.html">Submit</a></div></footer>
+</body></html>
