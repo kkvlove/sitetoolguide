@@ -11,7 +11,7 @@ import html, json, os, datetime
 
 BASE = "https://kkvlove.github.io/sitetoolguide"
 OUT = os.path.join(os.path.dirname(__file__), "site")
-TODAY = "2026-12-18"
+TODAY = "2026-12-20"
 SITE = "SiteToolGuide"
 TAG = "Construction measuring tools, safety gear & outdoor workwear, chosen by a site engineer"
 
@@ -561,6 +561,252 @@ ARTICLES = [
         ("What is the biggest winter mistake?","Cotton next to skin and over-insulating during exertion, then chilling in damp layers.")]),
 ]
 
+
+# --- Skimlinks qualification upgrade 2026-12-20 ---
+# Outbound retailer/brand links per guide. Every URL was checked with curl on
+# 2026-12-20; brand category/product pages are used where reachable, otherwise
+# the brand/retailer homepage (noted as such in the link text). No prices are
+# stated on this site; readers verify price/stock on the retailer page.
+OUTBOUND = {
+ "best-laser-distance-measurer-construction": [
+  ("Bosch Tools (official site)", "https://www.boschtools.com/", "GLM laser measure range and datasheets"),
+  ("Leica Geosystems (official site)", "https://www.leica-geosystems.com/", "DISTO laser distance meters"),
+  ("Grainger safety & tools catalogue", "https://www.grainger.com/category/safety", "US industrial retailer listings")],
+ "bosch-glm165-vs-leica-disto-d2": [
+  ("Bosch Tools (official site)", "https://www.boschtools.com/", "GLM165-27CG specifications"),
+  ("Leica Geosystems (official site)", "https://www.leica-geosystems.com/", "DISTO D2 specifications")],
+ "best-tape-measure-construction": [
+  ("Milwaukee tape measures", "https://www.milwaukeetool.com/Products/Measuring-Tools/Tape-Measures", "STUD tape measure range"),
+  ("Stanley Tools (official site)", "https://www.stanleytools.com/", "FATMAX tape measures"),
+  ("Komelon USA (official site)", "https://www.komelonusa.com/", "dual-scale tape measures")],
+ "how-to-choose-laser-level": [
+  ("Topcon Positioning lasers", "https://www.topconpositioning.com/lasers", "rotary and grade lasers"),
+  ("DeWalt (official site)", "https://www.dewalt.com/", "cross-line and rotary laser levels"),
+  ("Bosch Tools (official site)", "https://www.boschtools.com/", "laser level range")],
+ "best-digital-angle-finder": [
+  ("Wixey (official site)", "https://www.wixey.com/", "digital angle gauges"),
+  ("Klein Tools (official site)", "https://www.kleintools.com/", "digital angle finders and levels")],
+ "best-safety-glasses-construction": [
+  ("Pyramex Safety (official site)", "https://www.pyramexsafety.com/", "Z87+ safety glasses range"),
+  ("Uline safety glasses", "https://www.uline.com/Grp_260/Safety-Glasses", "retailer listings for site eyewear"),
+  ("uvex safety (official site)", "https://www.uvex-safety.com/", "anti-fog safety eyewear")],
+ "best-work-gloves-rebar-concrete": [
+  ("Mechanix Wear (official site)", "https://www.mechanix.com/", "cut-resistant work gloves"),
+  ("Magid Glove & Safety (official site)", "https://www.magidglove.com/", "ANSI cut-level glove range"),
+  ("Ergodyne (official site)", "https://www.ergodyne.com/", "work gloves and PPE")],
+ "best-hearing-protection-construction": [
+  ("Grainger safety catalogue", "https://www.grainger.com/category/safety", "earplugs and earmuffs with NRR ratings"),
+  ("Uline (official site)", "https://www.uline.com/", "hearing protection listings"),
+  ("Ergodyne (official site)", "https://www.ergodyne.com/", "hearing protection range")],
+ "best-respirator-concrete-dust-silica": [
+  ("MSA Safety (official site)", "https://www.msasafety.com/", "half-mask respirators and filters"),
+  ("Sundstrom Safety (official site)", "https://www.sundstromsafety.com/", "half-mask respirator systems"),
+  ("GVS (official site)", "https://www.gvs.com/", "respiratory protection range")],
+ "best-knee-pads-concrete-work": [
+  ("Ergodyne (official site)", "https://www.ergodyne.com/", "ProFlex knee pad range"),
+  ("Grainger safety catalogue", "https://www.grainger.com/category/safety", "knee pad listings"),
+  ("Uline (official site)", "https://www.uline.com/", "knee protection listings")],
+ "best-tool-belt-site-engineer": [
+  ("Klein Tools (official site)", "https://www.kleintools.com/", "tool belts and pouches"),
+  ("Occidental Leather (official site)", "https://www.occidentalleather.com/", "leather tool belt systems"),
+  ("ToughBuilt (official site)", "https://www.toughbuilt.com/", "clip-on pouch systems")],
+ "site-engineer-measuring-kit-checklist": [
+  ("Bosch Tools (official site)", "https://www.boschtools.com/", "laser measures and levels"),
+  ("Milwaukee tape measures", "https://www.milwaukeetool.com/Products/Measuring-Tools/Tape-Measures", "tape measure range"),
+  ("Klein Tools (official site)", "https://www.kleintools.com/", "angle finders and hand tools")],
+ "best-waterproof-work-boots": [
+  ("KEEN Utility work boots", "https://www.keenfootwear.com/collections/work", "waterproof composite-toe work boots"),
+  ("Danner men's work boots", "https://www.danner.com/men/work", "waterproof work boot range"),
+  ("Merrell men's work boots", "https://www.merrell.com/US/en/mens-work-boots/", "waterproof work and hiker range")],
+ "best-headlamps-night-work-camping": [
+  ("Petzl lighting", "https://www.petzl.com/US/en/Sport/Lighting", "ACTIK and headlamp range"),
+  ("Fenix headlamps", "https://www.fenixlighting.com/collections/headlamps", "high-output headlamps"),
+  ("Black Diamond (official site)", "https://www.blackdiamondequipment.com/", "Spot headlamp range")],
+ "best-rain-gear-outdoor-work": [
+  ("Grundens rain gear", "https://grundens.com/collections/rain-gear", "commercial rain gear range"),
+  ("Frogg Toggs (official site)", "https://www.froggtoggs.com/", "lightweight packable rainwear"),
+  ("Fristads workwear (official site)", "https://www.fristads.com/en", "EU workwear rain shells")],
+ "best-insulated-work-gloves-winter": [
+  ("Kinco (official site)", "https://kinco.com/", "insulated leather work gloves"),
+  ("Mechanix Wear (official site)", "https://www.mechanix.com/", "ColdWork insulated gloves"),
+  ("Magid Glove & Safety (official site)", "https://www.magidglove.com/", "insulated glove range")],
+ "best-work-pants-outdoor-work": [
+  ("Dickies (official site)", "https://www.dickies.com/", "work pants range"),
+  ("Fristads workwear (official site)", "https://www.fristads.com/en", "EU work trousers"),
+  ("Blaklader (official site)", "https://www.blaklader.com/", "workwear trousers")],
+ "best-thermal-base-layers-outdoor-work": [
+  ("Smartwool men's base layers", "https://www.smartwool.com/men/base-layers.html", "merino base layer range"),
+  ("Polartec fabrics", "https://www.polartec.com/fabrics", "grid-fleece and synthetic insulation fabrics"),
+  ("Sportsman's Warehouse (official site)", "https://www.sportsmans.com/", "US outdoor retailer base layers")],
+ "best-work-backpacks-site-outdoor": [
+  ("Klein Tools (official site)", "https://www.kleintools.com/", "tool backpacks"),
+  ("Osprey (official site)", "https://www.osprey.com/", "daypack range"),
+  ("Deuter (official site)", "https://www.deuter.com/", "daypack range"),
+  ("Bellroy (official site)", "https://bellroy.com/", "commuter backpacks")],
+ "safety-toe-vs-soft-toe-boots": [
+  ("KEEN Utility work boots", "https://www.keenfootwear.com/collections/work", "composite-toe safety boots"),
+  ("Danner men's work boots", "https://www.danner.com/men/work", "safety-toe work boots"),
+  ("Merrell men's work boots", "https://www.merrell.com/US/en/mens-work-boots/", "soft-toe waterproof hikers")],
+ "best-waterproof-jackets-outdoor-work": [
+  ("Grundens rain gear", "https://grundens.com/collections/rain-gear", "waterproof work jackets"),
+  ("Fristads workwear (official site)", "https://www.fristads.com/en", "hi-vis waterproof shells"),
+  ("Blaklader (official site)", "https://www.blaklader.com/", "waterproof workwear jackets")],
+ "winter-workwear-layering-system": [
+  ("Smartwool men's base layers", "https://www.smartwool.com/men/base-layers.html", "merino base layers"),
+  ("Polartec fabrics", "https://www.polartec.com/fabrics", "mid-layer fleece fabrics"),
+  ("Fristads workwear (official site)", "https://www.fristads.com/en", "winter workwear systems")],
+ "what-does-ip65-mean-laser-measure": [
+  ("Bosch Tools (official site)", "https://www.boschtools.com/", "IP65-rated GLM laser measures"),
+  ("Leica Geosystems (official site)", "https://www.leica-geosystems.com/", "DISTO sealing ratings")],
+ "green-vs-red-laser-measure-outdoors": [
+  ("Bosch Tools (official site)", "https://www.boschtools.com/", "green-beam GLM models"),
+  ("Leica Geosystems (official site)", "https://www.leica-geosystems.com/", "red-beam DISTO models")],
+ "how-long-do-waterproof-work-boots-stay-waterproof": [
+  ("KEEN Utility work boots", "https://www.keenfootwear.com/collections/work", "waterproof boot construction and care"),
+  ("Danner men's work boots", "https://www.danner.com/men/work", "waterproof lining and boot care"),
+  ("Merrell men's work boots", "https://www.merrell.com/US/en/mens-work-boots/", "waterproof membrane boots")],
+ "composite-toe-vs-steel-toe-boots": [
+  ("KEEN Utility work boots", "https://www.keenfootwear.com/collections/work", "composite-toe models"),
+  ("Danner men's work boots", "https://www.danner.com/men/work", "steel and composite toe models")],
+ "what-nrr-rating-construction-hearing-protection": [
+  ("Grainger safety catalogue", "https://www.grainger.com/category/safety", "NRR-rated plugs and muffs"),
+  ("Uline (official site)", "https://www.uline.com/", "hearing protection listings"),
+  ("Ergodyne (official site)", "https://www.ergodyne.com/", "hearing protection range")],
+}
+
+ARTICLES += [
+ dict(slug="what-does-ip65-mean-laser-measure", cat="Measuring Tools", published="2026-12-20",
+  title="What Does IP65 Mean on a Laser Measure? IP Ratings Explained for Site Work",
+  desc="IP65, IP54 and IP67 decoded: what the digits promise for dust and water, and which rating a laser distance measurer needs on concrete, demolition and outdoor work.",
+  intro="IP65 on a laser measure is not marketing decoration: it is a tested promise about dust and water, defined by IEC 60529. The first digit covers solid particles, the second covers water. Understanding the two digits tells you whether a measure will survive concrete dust, rain on an open deck, or a washdown — and whether you are paying for sealing you do not need. This guide explains the scale from the standard, then applies it to the laser measures in our main comparison.",
+  criteria=["First digit 6 = dust-tight: no dust ingress under test conditions. Digit 5 = dust-protected: limited ingress that must not interfere with operation.",
+   "Second digit 5 = protected against water jets from any direction. Digit 4 = splashing water. Digit 7 = temporary immersion, a different test from jets.",
+   "IP65 therefore means dust-tight plus water-jet proof: the right level for concrete cutting dust, rain and site washdowns.",
+   "IP54 means dust-protected plus splash-proof: fine for fit-out and interiors, weaker in driving dust and rain.",
+   "An IP rating applies to the sealed housing as tested; a cracked case, open battery door or damaged gasket voids the promise in practice.",
+   "Sealing does not equal drop resistance: check drop claims separately, and keep the pouch and wrist loop in use."],
+  picks=[
+   dict(name="IP65 laser measures (e.g. Bosch GLM165 class)", best="Best for concrete, demolition and outdoor decks",
+    specs="IEC 60529 IP65 · dust-tight · water-jet proof · sealed keypad and housing",
+    body="On groundworks, concrete frames and demolition, fine dust is the main killer of electronics and optics. A dust-tight housing with jet-proof sealing means you can wipe the unit down, work through rain showers and store it in a dusty cabin without the display fogging or keys failing. If your measuring happens outdoors or around cutting and grinding, IP65 is the rating to insist on, and it is one reason the green-beam Bosch class leads our main laser measure guide for mixed site work."),
+   dict(name="IP54 laser measures (e.g. Leica DISTO D2 class)", best="Best for fit-out, surveying and interiors",
+    specs="IEC 60529 IP54 · dust-protected · splash-proof · folding endpiece models common",
+    body="IP54 is not a defect; it is a different design point. Interior surveying and fit-out work values the folding endpiece, measurement logic and range more than jet-proof sealing, and splash protection covers the realistic water risk indoors. The trade is discipline: keep the unit out of driving rain and heavy dust, dry it before storage, and do not leave it on a wet slab. Many long-range precision models sit at IP54, so the choice is about environment, not quality."),
+   dict(name="Unrated budget laser measures", best="Only as a backup or estimating tool",
+    specs="No IEC 60529 rating stated · sealing unknown · accuracy claims vary",
+    body="If a listing quotes range and accuracy but no IP rating, assume the housing is not sealed to any tested standard. That can still be acceptable as a second unit in the truck for rough quantities, but do not rely on it for payment measurements or setting out, and expect dust to shorten its life. The saving disappears quickly if the unit fails mid-project and a replacement has to be bought at short notice.")],
+  mistakes=["Reading IP65 as waterproof for immersion: jet-proof (5) and immersion (7) are different tests; do not drop an IP65 measure in a puddle and expect the rating to save it.",
+   "Assuming a higher second digit always includes the lower ones: IP67 does not automatically mean jet-proof unless dual-rated IP65/IP67.",
+   "Ignoring the battery door and endpiece seals after a drop; inspect gaskets when you change batteries."],
+  faqs=[("Is IP65 enough for rain on site?","Yes. IP65 covers water jets from any direction, which includes heavy rain. It does not cover immersion, so retrieve a dropped unit from standing water quickly and dry it."),
+        ("IP54 or IP65 for a laser measure?","IP65 for outdoor, concrete and demolition work; IP54 is acceptable for interiors and fit-out where range and measurement functions matter more. See our laser distance measurer guide for model-level picks."),
+        ("Does IP65 make a laser measure drop-proof?","No. Ingress protection and impact resistance are separate; check the manufacturer's drop specification and use the pouch.")]),
+ dict(slug="green-vs-red-laser-measure-outdoors", cat="Measuring Tools", published="2026-12-20",
+  title="Green vs Red Laser Measure: Which Beam Is Easier to See Outdoors?",
+  desc="Green beams are up to four times more visible than red in bright conditions. Here is when that matters on site, what it costs in battery life, and which to buy.",
+  intro="The single biggest usability difference between modern laser distance measurers is beam colour. Human eyes are most sensitive to green light around 555 nm, so a green laser dot looks far brighter than a red dot of the same power — manufacturers commonly quote up to four times the visibility. On a sunlit slab or a bright shell-and-core floor, that decides whether you find the dot in two seconds or hunt for it for thirty. This guide explains the trade-offs honestly, including battery life and price class, without inventing test numbers.",
+  criteria=["Visibility: green wins in daylight, bright interiors and long shots across sunlit floors; red is fine in shade and normal indoor light.",
+   "Battery: green diodes draw more power, so expect shorter runtime per charge or set of cells; check the datasheet figure, not the headline.",
+   "Range and accuracy are independent of colour: a red-beam long-range model still out-ranges a green-beam short-range one.",
+   "Target surface matters for both colours: dark, rough or angled surfaces weaken the return; a target plate helps either beam.",
+   "Laser class and eye safety: site laser measures are typically Class 2; never stare into the beam regardless of colour.",
+   "Price class: green models usually sit one price step above the equivalent red model; decide if your environment justifies it."],
+  picks=[
+   dict(name="Green-beam class (e.g. Bosch GLM165-27CG)", best="Best for outdoor and bright-shell measuring",
+    specs="Green beam · 50 m class range · IP65 sealing on leading models · Bluetooth options",
+    body="If you measure slab dimensions, facade openings or room sizes on bright floors, green is the practical choice: the dot stays findable at distances where red disappears into glare. The costs are real but manageable — higher purchase price and faster battery drain — and both are outweighed when measuring is a daily task rather than an occasional one. Pair green with IP65 sealing and you have the combination our main guide recommends for mixed indoor and outdoor site work."),
+   dict(name="Red-beam long-range class (e.g. Leica DISTO D2)", best="Best for range, interiors and surveying logic",
+    specs="Red beam · 100 m class range · IP54 sealing · folding endpiece · Bluetooth",
+    body="Red remains the standard where range and measurement functions lead: surveying interiors, long bays and facades from shade, and corner work with a folding endpiece. Indoors the red dot is perfectly visible, battery life is longer, and the money saved versus green can buy range instead. The weakness appears only when you step into direct sun at distance; a target plate, shading the target with your body, or measuring at a quieter hour usually solves it."),
+   dict(name="Red-beam value class (e.g. Bosch GLM165-27C)", best="Best value professional pick for indoor work",
+    specs="Red beam · 50 m class range · IP65 sealing · AA batteries on many models",
+    body="The same accuracy and sealing as green equivalents for less money, with easy-to-swap AA cells. For fit-out, services coordination and quantity checks under a roof, this is often the rational buy. Be honest about your environment, though: if half your measuring is outdoors, the daily frustration of hunting a red dot costs more time than the price difference ever saved.")],
+  mistakes=["Comparing beam colour while ignoring range: a 50 m green unit cannot measure a 90 m warehouse bay, however visible the dot.",
+   "Trusting visibility claims without checking laser class and output power on the datasheet.",
+   "Measuring to glass or polished steel with either colour and trusting the reading; use a matte target."],
+  faqs=[("Is a green laser measure worth it?","Yes if you regularly measure in daylight or bright interiors; no if nearly all your work is indoors, where red is visible and cheaper with longer battery life."),
+        ("Does beam colour affect accuracy?","No. Accuracy is set by the measurement electronics and conditions; both colours are rated around plus or minus 1.5 mm in the professional class."),
+        ("Why do green models cost more?","Green laser diodes are more complex to produce and draw more power, so manufacturers price green models a step above red equivalents.")]),
+ dict(slug="how-long-do-waterproof-work-boots-stay-waterproof", cat="Outdoor & Workwear", published="2026-12-20",
+  title="How Long Do Waterproof Work Boots Stay Waterproof? Membrane Life and Care",
+  desc="Waterproof membranes fail from flexing, contamination and neglected leather, not from a fixed expiry date. How long boots really stay dry, and the care that extends it.",
+  intro="There is no honest fixed number of months for waterproof boot life, and any guide that gives one without conditions is guessing. A waterproof membrane boot stays dry until one of three things happens: the membrane or its seams are damaged by flexing and abrasion, the outer leather or fabric wets out and overwhelms the system, or water simply comes over the top. With daily site use and basic care, quality membrane boots commonly stay waterproof for a large part of their service life; neglected boots can leak within a season. This guide explains the failure modes and the care routine that delays them.",
+  criteria=["Construction: membrane booties (e.g. KEEN.DRY, Gore-Tex class) versus treated leather; membranes block liquid water while passing vapour, but seams are the weak point.",
+   "Flex cycles: the toe flex area creases thousands of times a day; cracking and seam tape failure start there, especially when boots dry stiff between shifts.",
+   "Wetting out: when the outer material saturates, breathability collapses and feet feel wet from sweat even if the membrane still holds.",
+   "Contamination: concrete slurry, oils and solvents attack membranes and leather; rinse boots after concrete work.",
+   "Drying: slow air drying preserves leather and adhesives; radiators and direct heat crack leather and delaminate soles.",
+   "Fit and socks: a boot that is too tight compresses insulation and circulation; merino work socks manage the moisture that does get in."],
+  picks=[
+   dict(name="Membrane safety boots (KEEN Utility / Danner class)", best="Best for wet groundworks and winter sites",
+    specs="Waterproof membrane bootie · composite or steel toe options · insulated versions available",
+    body="For crews standing in wet excavations, on muddy formation or through winter rain, a membrane safety boot is the right tool, and the membrane will usually outlast the outsole tread if the boots are cleaned and dried properly. Expect the first leaks, when they come, at the toe flex or where the upper meets the sole — inspect those areas monthly. Rotating two pairs so each dries fully between shifts is the single most effective life extender, because constant damp accelerates every failure mode."),
+   dict(name="Treated full-grain leather boots", best="Best for abrasion-heavy work with intermittent wet",
+    specs="Full-grain leather · water-resistant treatment · resoleable on some models",
+    body="Thick leather with regular conditioning sheds water well and survives abrasion that shreds fabric uppers, which is why traditional work boots remain popular for formwork and steel fixing. They are water-resistant rather than truly waterproof: prolonged standing water will eventually soak through. The advantage is maintainability — clean, condition and re-proof the leather and performance comes back, whereas a failed membrane cannot be repaired in the field."),
+   dict(name="Soft-toe waterproof hikers (Merrell / KEEN Targhee class)", best="Best where no safety toe is required",
+    specs="Waterproof membrane · cushioned midsole · lighter than safety boots",
+    body="Where site rules allow soft toes — inspections, surveying, light outdoor work — waterproof hikers give all-day comfort and reliable rain protection. Their lighter uppers flex more and abrade faster than work boots, so membrane life is typically shorter under daily abuse. Keep them for the work they suit and they stay dry for seasons; use them as demolition boots and they will not.")],
+  mistakes=["Drying boots on a radiator or with a heat gun, which cracks leather and breaks down adhesives and seam tape.",
+   "Never cleaning concrete slurry off uppers; alkaline residue destroys leather and membrane coatings.",
+   "Judging waterproofing by the first wet-feeling day without checking whether the outer has simply wetted out and needs re-proofing."],
+  faqs=[("Why do my waterproof boots leak at the toes first?","The toe flex area bends with every step, so membrane creasing and seam stress concentrate there. Cleaning, conditioning and rotating pairs slows the damage."),
+        ("Can waterproofing be restored?","Outer water repellency can be restored with cleaning and re-proofing treatments. A torn or delaminated internal membrane cannot be repaired; that is end of waterproof life."),
+        ("How should work boots be dried?","Remove insoles, stuff loosely with newspaper, and air dry at room temperature away from direct heat. Rotate pairs if you work daily in wet conditions.")]),
+ dict(slug="composite-toe-vs-steel-toe-boots", cat="Outdoor & Workwear", published="2026-12-20",
+  title="Composite Toe vs Steel Toe Boots: Weight, Cold, Scanners and Standards",
+  desc="ASTM F2413 impact and compression ratings are the same for both toe types. The real differences are weight, temperature conduction, metal detectors and bulk.",
+  intro="Composite toe and steel toe boots must pass the same impact and compression tests under ASTM F2413 in the US (and EN ISO 20345 S-class requirements in Europe), so the choice is not about which protects more in the standard test. It is about weight on your feet for ten hours, cold conduction on winter steel, metal-detector gates, and how bulky the toe box feels. This guide separates the tested facts from the folklore, then links back to our waterproof work boot picks.",
+  criteria=["Standard: ASTM F2413 I/75 C/75 means impact and compression tested to the same levels for steel, composite and alloy toes; look for the label inside the boot.",
+   "Weight: composite toe caps are noticeably lighter than steel; over a long shift and many steps, crews feel the difference.",
+   "Temperature: steel conducts cold and heat; composite insulates, which matters on winter steel decks and hot asphalt.",
+   "Metal detectors and scanners: composite toes do not trigger walk-through detectors, a real advantage on secure sites and in airports.",
+   "Bulk: composite caps need more material for the same rating, so toe boxes can feel roomier or clumsier depending on last design.",
+   "Electrical hazard (EH) and static-dissipative (SD) ratings are separate labels; check them if your site requires them, whatever the toe material."],
+  picks=[
+   dict(name="Composite-toe safety boots (KEEN Utility class)", best="Best for long shifts, cold sites and scanner gates",
+    specs="ASTM F2413 composite toe · lighter than steel · non-metallic · waterproof options",
+    body="Composite is now the default recommendation for most site roles: lighter, warmer in winter, and invisible to metal detectors, with the same standardised impact rating as steel. Modern composite caps have closed the old bulk gap, and waterproof insulated versions suit groundworks and winter work. The honest caveats are price, usually a step above basic steel, and the fact that after a serious impact any safety toe — steel or composite — means the boot should be replaced, because hidden damage cannot be inspected away."),
+   dict(name="Steel-toe safety boots (traditional class)", best="Best value and slimmest toe profile",
+    specs="ASTM F2413 steel toe · proven design · lowest price class · conducts temperature",
+    body="Steel remains the value benchmark and gives the slimmest toe box, which some wearers prefer for ladder work and tight spaces. It also has decades of field history. The downsides are weight, cold conduction in winter — steel toes on frosty rebar are genuinely miserable — and triggering security scanners. For short shifts, warm climates and tight budgets, steel is still a rational buy; just do not claim it protects better under the standard, because the test levels are identical."),
+   dict(name="Alloy-toe (aluminium) boots", best="Middle ground on weight and profile",
+    specs="ASTM F2413 alloy toe · lighter than steel · slimmer than most composite",
+    body="Aluminium alloy toes split the difference: lighter than steel, slimmer than composite, still metallic for scanners and still a temperature conductor, though less punishing than steel. They are common in athletic-style safety shoes for warehouse and light industrial work. On heavy construction sites, check sole puncture protection and ankle support as carefully as toe material; the toe cap is only one part of the safety specification.")],
+  mistakes=["Assuming steel toe means higher protection: under ASTM F2413 the I/75 C/75 test levels are the same for all toe materials.",
+   "Keeping boots after a heavy impact because they look fine; internal cap damage is not visible and the boot should be replaced.",
+   "Forgetting EH/SD labels when the site risk assessment requires them; toe material alone does not provide those ratings."],
+  faqs=[("Are composite toes as safe as steel toes?","Under ASTM F2413 both must pass the same impact (I/75) and compression (C/75) tests. Differences are weight, temperature conduction, scanners and bulk, not the rated protection level."),
+        ("Which toe is warmer in winter?","Composite, because it does not conduct cold like steel. Pair with insulation and merino socks for stationary winter work."),
+        ("Do composite toes set off metal detectors?","No, composite toe caps are non-metallic, which is why they suit secure sites and frequent flyers. Other metal parts of the boot may still trigger sensitive gates.")]),
+ dict(slug="what-nrr-rating-construction-hearing-protection", cat="Safety Gear", published="2026-12-20",
+  title="What NRR Rating Do You Need for Construction Hearing Protection?",
+  desc="OSHA limits, NRR derating and a simple selection method: match plugs or muffs to your actual noise level, then wear them for the whole exposure.",
+  intro="NRR, the Noise Reduction Rating printed on earplugs and earmuffs, is a laboratory number, not a guarantee. OSHA's permissible exposure limit for construction is 90 dBA averaged over eight hours, with hearing conservation requirements from 85 dBA, and typical site plant — breakers, cut-off saws, compactors — runs well above that. The right question is not which product has the biggest NRR, but how much reduction your measured noise level needs, after realistic derating, and whether the protection stays on for the full exposure. This guide gives the method.",
+  criteria=["Know the level: use a sound level meter or your site noise assessment; guessing from how loud it feels underestimates risk.",
+   "Target: bring exposure at the ear below 85 dBA to stay out of hearing-conservation territory, and below 90 dBA at minimum.",
+   "Derating: regulators assume real-world protection below lab NRR. A common OSHA method subtracts 7 dB then halves the remainder for A-weighted estimates; NIOSH derates by product type.",
+   "Fit dominates: a correctly inserted foam plug (NRR 32-33 class) beats a poorly worn premium muff every time.",
+   "Duration: removing protection for even a few loud minutes per hour destroys most of the benefit; intermittent noise needs protection that goes on fast.",
+   "Compatibility: hard-hat-mounted muffs or plugs; standard muffs fight helmet straps and get left off."],
+  picks=[
+   dict(name="Foam earplugs (NRR 32-33 class)", best="Best maximum protection for continuous loud work",
+    specs="NRR 32-33 · disposable · roll-down insertion · lowest cost per day",
+    body="For breakers, sawing and other continuous high noise, correctly inserted foam plugs give the highest rated protection available and work with any helmet. Technique is everything: roll the plug thin, pull the ear up and back, insert deep and hold while it expands. Half-inserted plugs protect almost nothing, which is why training matters more than brand. Keep pairs everywhere — cabin, pocket, toolbox — because the best hearing protection is the one that is actually worn for the whole exposure."),
+   dict(name="Cap-mounted earmuffs (NRR 25-28 class)", best="Best for intermittent plant noise with hard hats",
+    specs="Helmet mount · flip-up parking · consistent fit without insertion skill",
+    body="When noise comes and goes — deliveries, intermittent plant, short cutting tasks — muffs that live on the helmet get used, and used protection beats theoretical protection. The NRR is lower than foam plugs, so check the derated figure against your noise level for the loudest tasks. Seals must sit flat: safety glasses arms and hood edges breaking the seal quietly remove much of the rating, so test the combination you actually wear."),
+   dict(name="Electronic level-dependent muffs", best="Best for supervisors, spotters and banksmen",
+    specs="Amplifies speech · caps loud impulse noise · battery powered · communication options",
+    body="Supervisors remove ordinary muffs to hear instructions, which is exactly when protection is lost. Level-dependent muffs pass speech and warning sounds while capping loud noise, removing the excuse. They cost more and need battery discipline, so issue them to roles that genuinely need communication rather than the whole crew. Check the passive NRR as well as the electronics: if batteries die, the muff should still protect as a conventional muff.")],
+  mistakes=["Choosing by headline NRR without derating or knowing the actual noise level on your task.",
+   "Wearing plugs half-inserted, or muffs over hood edges and glasses arms that break the seal.",
+   "Removing protection to talk during loud work instead of stepping away or using level-dependent muffs."],
+  faqs=[("What NRR do I need for 100 dBA work?","You need at least 15 dB of real reduction to reach 85 dBA at the ear. After derating, that points to high-NRR foam plugs correctly fitted, or dual protection for higher levels; confirm with your site noise assessment."),
+        ("Are earmuffs or earplugs better?","Foam plugs rate higher (NRR 32-33) when inserted correctly; muffs are more consistent for intermittent noise and untrained users. Fit and wearing time decide real protection."),
+        ("What is NRR derating?","An adjustment regulators apply because laboratory ratings overstate field protection. OSHA and NIOSH publish derating methods; use them when comparing products against a measured noise level.")]),
+]
+
 CSS = """*{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;color:#17202a;line-height:1.65;background:#f7f9fb}
 header{background:#0f2a43;color:#fff;padding:16px 20px}
@@ -636,7 +882,7 @@ def page(title, desc, path, body, schema=None, og_type="article"):
 <link rel="stylesheet" href="{BASE}/style.css">{ld}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9358198500312097" crossorigin="anonymous"></script></head><body>
 <header><a class="brand" href="{BASE}/">{SITE}</a><div class="tagline">{TAG}</div><nav>{nav}</nav></header>
 <main>{body}</main>
-<footer>{SITE} — {TAG}.<br>Operated by Jiangling He, Chongqing, China · <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a><br>
+<footer>{SITE} — {TAG}.<br>Operated by Adrian He, Chongqing, China · <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a><br>
 <a href="{BASE}/about.html">About</a> · <a href="{BASE}/editorial-policy.html">Editorial Policy</a> · <a href="{BASE}/partner-with-us.html">Partner With Us</a> · <a href="{BASE}/contact.html">Contact</a> · <a href="{BASE}/affiliate-disclosure.html">Affiliate Disclosure</a> · <a href="{BASE}/privacy.html">Privacy</a><br>
 Prices and specs change; verify with the retailer/manufacturer before buying.</footer>
 </body></html>"""
@@ -657,7 +903,7 @@ def breadcrumb(items):
             parts.append(f'<a href="{BASE}/{path}">{html.escape(label)}</a>')
     return f'<p class="breadcrumb">{" &rsaquo; ".join(parts)}</p>'
 
-AUTHOR_BOX = f"""<div class="author"><strong>By Jiangling He, civil site engineer.</strong>
+AUTHOR_BOX = f"""<div class="author"><strong>By Adrian He, civil site engineer.</strong>
 Six years on highway, bridge and building sites in China (site engineering, planning &amp; scheduling,
 construction documentation), now writing buyer's guides from manufacturer specifications and published
 standards. <a href="{BASE}/about.html">About the author</a> ·
@@ -665,8 +911,7 @@ standards. <a href="{BASE}/about.html">About the author</a> ·
 
 def article_html(a):
     picks = "".join(f"""<div class="card"><p class="best">{html.escape(p['best'])}</p><h3>{html.escape(p['name'])}</h3>
-<p class="specs">{html.escape(p['specs'])}</p><p>{html.escape(p['body'])}</p>
-<p><em>Affiliate link placeholder — to be replaced after affiliate program approval. No commission link is active yet.</em></p></div>""" for p in a["picks"])
+<p class="specs">{html.escape(p['specs'])}</p><p>{html.escape(p['body'])}</p></div>""" for p in a["picks"])
     crit = "".join(f"<li>{html.escape(c)}</li>" for c in a["criteria"])
     mist = "".join(f"<li>{html.escape(m)}</li>" for m in a["mistakes"])
     faq = "".join(f"<h3>{html.escape(q)}</h3><p>{html.escape(ans)}</p>" for q, ans in a["faqs"])
@@ -675,15 +920,21 @@ def article_html(a):
     if len(related) < 4:
         related += [x for x in ARTICLES if x["cat"] != a["cat"] and x["slug"] != a["slug"]][:4 - len(related)]
     rel_cards = "".join(card(x) for x in related)
+    outbound = "".join(
+        f'<li><a href="{u}" rel="nofollow sponsored noopener" target="_blank">{html.escape(label)}</a> — {html.escape(note)}</li>'
+        for label, u, note in OUTBOUND.get(a["slug"], []))
     cat_path = f"category-{CAT_SLUGS[a['cat']]}.html"
     body = f"""{breadcrumb([("Home", ""), (a["cat"], cat_path), (a["title"], None)])}
-<p class="meta">{html.escape(a['cat'])} · Updated {TODAY} · By Jiangling He, civil site engineer (6 years highway, bridge &amp; building sites)</p>
+<p class="meta">{html.escape(a['cat'])} · Updated {TODAY} · By Adrian He, civil site engineer (6 years highway, bridge &amp; building sites)</p>
 <h1>{html.escape(a['title'])}</h1>
-<div class="disclosure"><strong>Affiliate disclosure:</strong> This page may contain affiliate links once our affiliate accounts (including AvantLink, CJ and Amazon Associates) are approved. Until then, links are placeholders and earn nothing. Recommendations are based on manufacturer specs, published standards and site experience, not paid placement. See <a href="{BASE}/affiliate-disclosure.html">full disclosure</a> and our <a href="{BASE}/editorial-policy.html">editorial policy</a>.</div>
+<div class="disclosure"><strong>Affiliate disclosure:</strong> Outbound links on this page go to retailer and brand product/category pages so you can check current models and specifications. If our affiliate accounts are approved, some of those links may earn us a commission at no extra cost to you; until approval they earn nothing. Recommendations are based on manufacturer specs, published standards and site experience, not paid placement. See <a href="{BASE}/affiliate-disclosure.html">full disclosure</a> and our <a href="{BASE}/editorial-policy.html">editorial policy</a>.</div>
 <p>{html.escape(a['intro'])}</p>
 <h2>Quick comparison</h2><div class="tablewrap"><table><tr><th>Pick</th><th>Best for</th><th>Key specs</th></tr>{rows}</table></div>
 <h2>How to choose</h2><ul>{crit}</ul>
 <h2>Our picks in detail</h2>{picks}
+<h2>Where to check current models</h2>
+<p>Outbound links below go to the retailer or brand pages for the product classes above, so you can verify current models, specifications and availability before buying. We do not set prices; check the retailer page for today's price and stock.</p>
+<ul>{outbound}</ul>
 <h2>Common mistakes</h2><ul>{mist}</ul>
 <h2>FAQ</h2>{faq}
 {AUTHOR_BOX}
@@ -691,8 +942,8 @@ def article_html(a):
 <h2>Related guides</h2><div class="grid">{rel_cards}</div>"""
     schema = [
         {"@context": "https://schema.org", "@type": "Article", "headline": a["title"],
-         "description": a["desc"], "datePublished": "2026-12-15", "dateModified": TODAY,
-         "author": {"@type": "Person", "name": "Jiangling He", "jobTitle": "Civil site engineer",
+         "description": a["desc"], "datePublished": a.get("published", "2026-12-15"), "dateModified": TODAY,
+         "author": {"@type": "Person", "name": "Adrian He", "jobTitle": "Civil site engineer",
                     "url": f"{BASE}/about.html"},
          "publisher": {"@type": "Organization", "name": SITE, "url": f"{BASE}/"},
          "mainEntityOfPage": f"{BASE}/{a['slug']}.html"},
@@ -713,7 +964,7 @@ def category_html(cat):
     body = f"""{breadcrumb([("Home", ""), (cat, None)])}
 <h1>{html.escape(cat)} Guides</h1>
 <div class="catband"><p>{html.escape(CAT_INTRO.get(cat, ''))}</p>
-<p class="meta">{len(arts)} guides · Updated {TODAY} · By Jiangling He, civil site engineer</p></div>
+<p class="meta">{len(arts)} guides · Updated {TODAY} · By Adrian He, civil site engineer</p></div>
 <div class="grid">{cards}</div>
 {AUTHOR_BOX}"""
     schema = {"@context": "https://schema.org", "@type": "CollectionPage",
@@ -746,7 +997,7 @@ def main():
         "Buyer's guides for laser measures, laser levels, construction safety gear and outdoor workwear (waterproof boots, rain gear, headlamps, winter layering), written from 6 years of site engineering experience.",
         "", home_body,
         {"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": f"{BASE}/",
-         "author": {"@type": "Person", "name": "Jiangling He"}},
+         "author": {"@type": "Person", "name": "Adrian He"}},
         og_type="website")
     open(os.path.join(OUT, "index.html"), "w").write(home)
     for a in ARTICLES:
@@ -756,7 +1007,7 @@ def main():
     disc = page("Affiliate Disclosure", "How SiteToolGuide earns money and how recommendations are made.", "affiliate-disclosure.html",
       f"""{breadcrumb([("Home", ""), ("Affiliate Disclosure", None)])}
 <h1>Affiliate Disclosure</h1><p>SiteToolGuide is a reader-supported buyer's guide. Once approved, we may earn a commission through PartnerStack, AvantLink, CJ Affiliate, Awin and the Amazon Associates Program when you buy through links on this site, at no extra cost to you.</p>
-<p><strong>Current status ({TODAY}):</strong> affiliate accounts are not yet approved. Links marked as placeholders earn nothing and will be replaced only after approval.</p>
+<p><strong>Current status ({TODAY}):</strong> affiliate accounts are not yet approved. Outbound links go to retailer and brand pages for specification checking and currently earn nothing; if a program approves us, qualifying links may earn a commission at no extra cost to you.</p>
 <p>Recommendations are based on manufacturer specifications, published standards (ANSI/ISEA, ASTM, EN/ISO, OSHA, NIOSH) and the editor's construction site experience. We do not accept payment for placement or ranking, and we do not claim hands-on lab testing we have not performed. See our <a href="{BASE}/editorial-policy.html">editorial policy</a>.</p>""")
     open(os.path.join(OUT, "affiliate-disclosure.html"), "w").write(disc)
     priv = page("Privacy Policy", "What data SiteToolGuide collects (almost none).", "privacy.html",
@@ -765,7 +1016,7 @@ def main():
 <p>Our hosting provider may log standard server data (IP address, browser type, pages visited) for security and operations. If we add analytics or affiliate links in future, this page will be updated before they go live, and affiliate networks may set cookies to attribute purchases.</p>
 <p>Questions: contact the site editor at <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a>.</p>""")
     open(os.path.join(OUT, "privacy.html"), "w").write(priv)
-    about = page("About", "SiteToolGuide is operated by Jiangling He, a civil site engineer in Chongqing, China: buyer's guides for measuring tools, safety gear and outdoor workwear.", "about.html",
+    about = page("About", "SiteToolGuide is operated by Adrian He (Jiangling He), a civil site engineer in Chongqing, China: buyer's guides for measuring tools, safety gear and outdoor workwear.", "about.html",
       f"""{breadcrumb([("Home", ""), ("About", None)])}
 <h1>About SiteToolGuide</h1>
 <p><strong>SiteToolGuide is operated by Jiangling He, based in Chongqing, China.</strong></p>
@@ -778,7 +1029,7 @@ def main():
 <p>Method: manufacturer datasheets, published standards and vendor documentation checked at publication; clear disclosure of affiliate status; and no invented hands-on test claims. Full detail in our <a href="{BASE}/editorial-policy.html">editorial policy</a>.</p>
 <p class="meta">Page last updated: {TODAY}. Content guides are reviewed and date-stamped on each page.</p>
 <h2>Contact</h2>
-<p>Operator: Jiangling He, Chongqing, China<br>
+<p>Operator: Adrian He (Jiangling He), Chongqing, China<br>
 Email: <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a><br>
 LinkedIn: <a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.com/in/jiangling-he-a23117440</a></p>
 <h2>Affiliate disclosure</h2>
@@ -799,16 +1050,16 @@ LinkedIn: <a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.
 <h2>What we do not claim</h2>
 <p>We do not claim hands-on laboratory testing we have not performed, and we do not invent prices, sales figures, ratings or test results. Where a figure is manufacturer-rated (for example headlamp lumens or waterproof ratings), we say so and explain how to verify it. Product classes and example model lines are named so readers can check current specifications with the retailer or manufacturer before buying.</p>
 <h2>Affiliate links and independence</h2>
-<p>Once approved, some links may earn a commission through affiliate networks such as PartnerStack, AvantLink, CJ Affiliate, Awin and Amazon Associates, at no extra cost to the reader. Until approval, links are placeholders and earn nothing. Commission never determines inclusion or ranking; we do not accept paid placement. Every guide carries a disclosure, and the full position is on our <a href="{BASE}/affiliate-disclosure.html">affiliate disclosure</a> page.</p>
+<p>Once approved, some links may earn a commission through affiliate networks such as PartnerStack, AvantLink, CJ Affiliate, Awin and Amazon Associates, at no extra cost to the reader. Until approval, outbound retailer/brand links earn nothing. Commission never determines inclusion or ranking; we do not accept paid placement. Every guide carries a disclosure, and the full position is on our <a href="{BASE}/affiliate-disclosure.html">affiliate disclosure</a> page.</p>
 <h2>Updates and corrections</h2>
 <p>Guides are date-stamped and reviewed when standards, model lines or specifications change. If you spot an error — a wrong standard, an outdated specification, a broken link — email <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a> and we will check the source and correct the page.</p>
 <h2>Author</h2>
-<p>Guides are written by Jiangling He, civil site engineer. Background on the <a href="{BASE}/about.html">About page</a>.</p>""")
+<p>Guides are written by Adrian He (Jiangling He), civil site engineer. Background on the <a href="{BASE}/about.html">About page</a>.</p>""")
     open(os.path.join(OUT, "editorial-policy.html"), "w").write(policy)
-    contact = page("Contact", "Contact SiteToolGuide: operator Jiangling He, Chongqing, China. Email yundianmiao@outlook.com.", "contact.html",
+    contact = page("Contact", "Contact SiteToolGuide: operator Adrian He (Jiangling He), Chongqing, China. Email yundianmiao@outlook.com.", "contact.html",
       f"""{breadcrumb([("Home", ""), ("Contact", None)])}
 <h1>Contact SiteToolGuide</h1>
-<p>SiteToolGuide is operated by <strong>Jiangling He</strong>, a civil site engineer based in Chongqing, China.</p>
+<p>SiteToolGuide is operated by <strong>Adrian He (Jiangling He)</strong>, a civil site engineer based in Chongqing, China.</p>
 <div class="card"><h3>Email</h3><p><a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a></p>
 <p>For corrections to guides, affiliate program questions, and merchant or network enquiries. We read every message; replies come from the operator directly.</p></div>
 <div class="card"><h3>Professional profile</h3><p>LinkedIn: <a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.com/in/jiangling-he-a23117440</a></p></div>
@@ -818,13 +1069,13 @@ LinkedIn: <a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.
     partner = page("Partner With Us", "SiteToolGuide business model, audience, content categories and promotion strategy for affiliate networks and merchants: content/comparison publishing, SEO, Pinterest, Quora and short video, with full disclosure and no coupon, cashback or brand-term bidding.", "partner-with-us.html",
       f"""{breadcrumb([("Home", ""), ("Partner With Us", None)])}
 <h1>Partner With Us — Business &amp; Promotion Strategy</h1>
-<p class="meta">Last updated {TODAY} · Operator: Jiangling He, Chongqing, China · Contact: <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a></p>
+<p class="meta">Last updated {TODAY} · Operator: Adrian He (Jiangling He), Chongqing, China · Contact: <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a></p>
 <h2>What SiteToolGuide is</h2>
-<p>SiteToolGuide is an English-language <strong>content and product-comparison publisher</strong> for people choosing construction measuring tools, safety gear and outdoor workwear. It is operated by Jiangling He, a civil site engineer with six years on residential, highway and high-speed-rail sites in China (Lanzhou, Weifang, Liangshan and Wuhan), progressing from site technician to engineering supervisor and planning &amp; scheduling supervisor. He also operates e-commerce stores, so coverage is informed by both site practice and day-to-day retail operations.</p>
+<p>SiteToolGuide is an English-language <strong>content and product-comparison publisher</strong> for people choosing construction measuring tools, safety gear and outdoor workwear. It is operated by Adrian He (Jiangling He), a civil site engineer with six years on residential, highway and high-speed-rail sites in China (Lanzhou, Weifang, Liangshan and Wuhan), progressing from site technician to engineering supervisor and planning &amp; scheduling supervisor. He also operates e-commerce stores, so coverage is informed by both site practice and day-to-day retail operations.</p>
 <p>The site currently publishes <strong>{len(ARTICLES)} buyer's guides</strong> across four categories: <a href="{BASE}/category-outdoor-workwear.html">outdoor &amp; workwear</a> (waterproof work boots, rain gear, headlamps, winter gloves, thermal base layers, work pants, packs and layering systems), <a href="{BASE}/category-measuring-tools.html">measuring tools</a> (laser distance measurers, laser levels, tape measures, angle finders), <a href="{BASE}/category-safety-gear.html">safety gear</a> (eye, hearing, respiratory, hand and knee protection) and site tools. Every guide is date-stamped, states its method, compares documented specifications, explains the governing standards (ANSI/ISEA, ASTM, EN/ISO, OSHA, NIOSH where relevant), lists common buying mistakes and answers reader FAQs.</p>
 <h2>Business model</h2>
 <ul>
-<li><strong>Affiliate content/comparison:</strong> once approved by a network or merchant, relevant guides link to the merchant's product or category pages. We may earn a commission at no extra cost to the reader. Until approval, links are clearly marked placeholders and earn nothing.</li>
+<li><strong>Affiliate content/comparison:</strong> once approved by a network or merchant, relevant guides link to the merchant's product or category pages. We may earn a commission at no extra cost to the reader. Until approval, outbound retailer/brand links earn nothing.</li>
 <li><strong>Reader-first ranking:</strong> inclusion and ranking are based on documented specifications, standards fit and site use cases. We do not accept paid placement, and commission does not buy a higher ranking.</li>
 <li><strong>What we do not do:</strong> no coupon or voucher aggregation, no cashback, no toolbar or browser-extension traffic, no incentivised clicks, no pop-unders, no brand-term paid search, no trademark bidding, no doorway pages, no copied merchant copy, and no invented hands-on test results, prices, ratings or sales figures.</li>
 <li><strong>Disclosure:</strong> every guide carries an affiliate disclosure, with the full position on our <a href="{BASE}/affiliate-disclosure.html">affiliate disclosure</a> page and method on our <a href="{BASE}/editorial-policy.html">editorial policy</a> page. Social and video posts that contain affiliate links will disclose the relationship in the post itself.</li>
@@ -853,7 +1104,7 @@ LinkedIn: <a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.
 <p>SiteToolGuide launched in December 2026 and is a new site: traffic is currently minimal and we do not claim otherwise. The first 90 days are for indexing, content depth and channel setup — Search Console and Bing verification and sitemap submission are done, IndexNow is live, and the content plan above is being executed guide by guide. We review search impressions and clicks at day 30, 60 and 90; if a channel produces nothing, we fix indexing and content first rather than buying traffic. We do not buy traffic, links or engagement at any stage.</p>
 <h2>What we ask of partners</h2>
 <p>A fair trial with a small set of well-matched programs, clear brand and linking rules, and feedback if a placement or claim needs correcting — we correct pages promptly when a specification or standard changes. In return we offer relevant, disclosed, standards-based content written by a practitioner, no brand-term bidding, no coupon or cashback cannibalisation, and a named operator who answers email directly.</p>
-<p><strong>Contact:</strong> Jiangling He · <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a> · Chongqing, China · <a href="https://www.linkedin.com/in/jiangling-he-a23117440">LinkedIn</a></p>""")
+<p><strong>Contact:</strong> Adrian He (Jiangling He) · <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a> · Chongqing, China · <a href="https://www.linkedin.com/in/jiangling-he-a23117440">LinkedIn</a></p>""")
     open(os.path.join(OUT, "partner-with-us.html"), "w").write(partner)
     urls = ([f"{BASE}/"] + [f"{BASE}/category-{CAT_SLUGS[c]}.html" for c in cats]
             + [f"{BASE}/{a['slug']}.html" for a in ARTICLES]
