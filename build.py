@@ -11,7 +11,7 @@ import html, json, os, datetime
 
 BASE = "https://kkvlove.github.io/sitetoolguide"
 OUT = os.path.join(os.path.dirname(__file__), "site")
-TODAY = "2026-12-20"
+TODAY = "2026-12-23"
 SITE = "SiteToolGuide"
 TAG = "Construction measuring tools, safety gear & outdoor workwear, chosen by a site engineer"
 
@@ -672,6 +672,14 @@ OUTBOUND = {
   ("Grainger safety catalogue", "https://www.grainger.com/category/safety", "NRR-rated plugs and muffs"),
   ("Uline (official site)", "https://www.uline.com/", "hearing protection listings"),
   ("Ergodyne (official site)", "https://www.ergodyne.com/", "hearing protection range")],
+ "best-cordless-drill-driver-site-diy": [
+  ("DeWalt (official site)", "https://www.dewalt.com/", "20V MAX cordless drill/driver range and datasheets"),
+  ("Milwaukee Tool (official site)", "https://www.milwaukeetool.com/", "M18 and M12 drill/driver range"),
+  ("Bosch Tools (official site)", "https://www.boschtools.com/", "18V drill/driver range and specifications")],
+ "best-hi-vis-vests-jackets-construction": [
+  ("Ergodyne (official site)", "https://www.ergodyne.com/", "hi-vis vests and ANSI 107 garments"),
+  ("Fristads workwear (official site)", "https://www.fristads.com/en", "EN ISO 20471 hi-vis workwear"),
+  ("Blaklader (official site)", "https://www.blaklader.com/", "hi-vis jackets and trousers")],
 }
 
 ARTICLES += [
@@ -805,6 +813,79 @@ ARTICLES += [
   faqs=[("What NRR do I need for 100 dBA work?","You need at least 15 dB of real reduction to reach 85 dBA at the ear. After derating, that points to high-NRR foam plugs correctly fitted, or dual protection for higher levels; confirm with your site noise assessment."),
         ("Are earmuffs or earplugs better?","Foam plugs rate higher (NRR 32-33) when inserted correctly; muffs are more consistent for intermittent noise and untrained users. Fit and wearing time decide real protection."),
         ("What is NRR derating?","An adjustment regulators apply because laboratory ratings overstate field protection. OSHA and NIOSH publish derating methods; use them when comparing products against a measured noise level.")]),
+]
+
+ARTICLES += [
+ dict(slug="best-cordless-drill-driver-site-diy", cat="Site Tools", published="2026-12-23",
+  title="Best Cordless Drill Drivers for Site and DIY Work: 18V Platforms, Torque and Hammer Function Explained",
+  desc="Compact 12V vs full-size 18V drill drivers compared: brushless motors, chuck size, torque, hammer drilling into masonry, and why the battery platform matters more than the badge.",
+  intro="A cordless drill driver is the first power tool most site engineers, supervisors and serious DIYers buy, and the one they keep longest — because the batteries lock you into a platform. The drill itself is only half the purchase: every later saw, grinder, light and impact driver you add will share those batteries and that charger. This guide explains how to choose the platform and the drill class together, using manufacturer specifications and platform documentation checked in December 2026. We do not state prices; verify current models, kit contents and prices with the retailer before buying.",
+  criteria=["Battery platform first: 18V-class systems (sold as 20V MAX in North America, 18V elsewhere — same nominal voltage class) cover drills, saws, grinders and lights. Compact 12V-class systems are lighter and enough for assembly and light fixing, but the tool range is narrower.",
+   "Brushless motor: brushless drills run cooler, last longer and squeeze more work from each charge than brushed equivalents. On a tool you will use weekly for years, brushless is worth paying for.",
+   "Chuck size: a 13 mm (1/2 in) metal chuck takes the full range of site bits and survives being knocked; 10 mm (3/8 in) chucks suit compact drills and smaller bits only.",
+   "Torque and gears: two mechanical gears (low speed for driving large screws, high speed for drilling) matter more than a headline torque number. Compare torque in newton-metres within the same class, and treat inch-pound conversions carefully.",
+   "Hammer function: a hammer-drill setting lets one tool drill plug holes in brick and block. It is not a substitute for an SDS rotary hammer in reinforced concrete — if you drill concrete weekly, budget for both.",
+   "Kit contents: check whether the box includes batteries, charger and case, or is a bare tool. Two batteries beat one larger battery for site work, because one can charge while you work."],
+  picks=[
+   dict(name="Full-size 18V brushless hammer drill driver class (DeWalt 20V MAX, Milwaukee M18, Makita 18V LXT, Bosch Professional 18V)",
+    best="Best all-round choice for site and serious DIY work",
+    specs="18V-class platform · brushless motor · 13 mm metal chuck · two gears · hammer function · LED work light",
+    body="This is the class to buy if the drill will earn its keep: driving fixings into timber and steel stud, drilling joists and plates, and putting plug holes into masonry with the hammer setting. All four major platforms offer near-equivalent drills, so choose on the wider system — which brand's saws, grinders, lights and batteries your crew or local merchants already stock — rather than chasing a small torque difference on paper. Weight with a mid-size battery is the honest trade-off: these drills are noticeably heavier overhead than compact models, so handle one in store if ceiling work is common."),
+   dict(name="Compact 18V brushless drill driver class",
+    best="Best for fit-out, MEP and overhead work",
+    specs="18V-class battery · shorter head length · 13 mm or 10 mm chuck · brushless · lower weight",
+    body="Compact 18V drills keep the same batteries as the full-size range while shrinking the head and body for work inside cabinets, ceiling voids and stud walls. You give up some torque and hammer performance, which rarely matters for screws, pilot holes and light drilling. For engineers and supervisors who drill fixings and fit hardware rather than framing all day, this is often the drill that actually gets carried — and a carried drill beats a stronger one left in the cabin."),
+   dict(name="12V-class compact drill driver and driver kits",
+    best="Best for assembly, maintenance and light DIY",
+    specs="12V-class platform · very light · 10 mm chuck typical · often sold as drill + impact driver twin kits",
+    body="Twelve-volt kits are excellent for furniture, flat-pack, electrical accessories, snagging and maintenance rounds, and the twin-kit format pairs the drill with a small impact driver for screws. Be honest about the ceiling: large spade bits, hole saws in thick timber and masonry hammer drilling are beyond this class. Buy 12V as a second, lighter system or for genuinely light work — not as your only drill if construction tasks are on the list."),
+   dict(name="Budget brushed drill driver kits",
+    best="Only for occasional household use",
+    specs="Brushed motor · plastic chuck common · one battery typical · limited platform range",
+    body="The cheapest kits drill holes in plasterboard and assemble furniture perfectly well. The costs show up later: brushes wear, a single battery stops work while it charges, and the platform usually has no path to the saws and grinders you will want next. If the drill will be used monthly or on site, the saving is false economy; if it will be used twice a year at home, it is a rational buy.")],
+  mistakes=["Buying the drill and ignoring the platform: batteries and chargers are the long-term cost, and mixing brands means carrying two of everything.",
+   "Expecting a hammer-drill setting to replace an SDS rotary hammer in reinforced concrete; it will be slow, hot and hard on bits.",
+   "Comparing torque figures across brands without checking units and test methods — newton-metres, inch-pounds and 'unit watts out' are not interchangeable.",
+   "Running masonry bits at full speed until they glow: hammer drilling needs steady pressure, correct speed and pauses to clear dust, or the carbide tip is ruined."],
+  faqs=[("18V or 12V drill driver?","18V-class if this is your main drill for construction or renovation; 12V-class for assembly, maintenance and light DIY, or as a lighter second tool."),
+        ("Do I need the hammer function?","If you ever drill plug holes in brick, block or mortar, yes — it saves carrying a second tool. For reinforced concrete, you still need an SDS rotary hammer."),
+        ("Brushless or brushed?","Brushless for weekly use: longer runtime, less heat, no brushes to wear out. Brushed only makes sense at the lowest budget for occasional use."),
+        ("One big battery or two smaller ones?","Two smaller batteries for site work: one in the tool, one on charge, and less weight in the hand. One large battery suits continuous heavy drilling.")]),
+ dict(slug="best-hi-vis-vests-jackets-construction", cat="Safety Gear", published="2026-12-23",
+  title="Best Hi-Vis Vests and Jackets for Construction: ANSI 107 and EN ISO 20471 Classes Explained",
+  desc="Class 2 vs Class 3, Type R vs Type O, vest vs jacket: how hi-vis standards work, what your site or road rules require, and how to choose garments that stay compliant.",
+  intro="Hi-vis clothing is PPE with a standard behind it, not just bright fabric. In North America the reference is ANSI/ISEA 107; in Europe and much of the world it is EN ISO 20471. Both grade garments by how much fluorescent background material and retroreflective tape they carry, and both are enforced by site rules, road-work regulations and client requirements. Wearing the wrong class can mean being turned away at the gate; wearing a faded, dirty vest can mean the garment no longer does its job even if the label was right. This guide explains the classes and garment choices, checked against the published standards in December 2026.",
+  criteria=["Class is about visible area: higher classes require more fluorescent background material and more retroreflective tape. Class 3 is the highest-visibility tier and typically means sleeves or a full torso-plus-arms garment; Class 2 is the common site and road-work vest tier; Class 1 is for low-risk environments away from traffic.",
+   "ANSI/ISEA 107 types: Type R is for roadway work, Type P for public-safety roles, Type O for off-road occupational use. Road rules usually specify Type R and a minimum class — check the requirement for your road authority and task, not just the site gate rule.",
+   "EN ISO 20471 classes 1 to 3 follow the same area principle. A garment certified to one standard is not automatically certified to the other; the label should state the standard and class explicitly.",
+   "Colour: fluorescent yellow-green and orange-red are the standard background colours. Choose the colour that contrasts with your environment and matches site or company rules; some rail and road regimes mandate a specific colour.",
+   "Fit over layers: the vest or jacket must close fully over winter clothing without the tape bands being hidden, twisted or covered by harnesses, tool belts and backpacks. If a harness goes over the vest, check the combined visibility still meets the requirement.",
+   "Condition and washing: fluorescence fades with UV and washing, and tape loses reflectivity when dirty or cracked. Follow the manufacturer's maximum wash cycles on the label and replace garments that are faded, torn or oil-stained."],
+  picks=[
+   dict(name="Class 2 hi-vis vest (ANSI 107 Type R / EN ISO 20471 Class 2)",
+    best="Best default for general construction sites",
+    specs="Fluorescent background + retroreflective tape bands · zip or hook-and-loop front · sizes to fit over layers",
+    body="The standard site vest: enough background and tape area for plant, lifting operations and general construction traffic, light enough to wear all shift in summer. Buy the size that closes over your winter jacket, choose a zip front if you open and close it often, and keep a clean spare — a vest caked in concrete dust is visibly less bright and can fail a gate check. Pockets are useful for a phone and permit cards, but check loaded pockets do not pull the tape bands out of shape."),
+   dict(name="Class 3 hi-vis jacket or long-sleeve garment",
+    best="Best for road work, night work and high-speed traffic exposure",
+    specs="Highest background/tape area · sleeves with tape bands · often waterproof and insulated versions available",
+    body="Where workers are exposed to fast traffic, poor light or complex backgrounds, Class 3 is commonly required, and the sleeves are what push a garment into that tier. Waterproof Class 3 jackets solve two problems at once in winter, provided the shell is certified as a hi-vis garment and not merely a bright rain jacket. Confirm the label class with the garment fully closed and the hood position you will actually work in."),
+   dict(name="Hi-vis trousers and bib overalls (as part of an ensemble)",
+    best="Best for adding visibility below the waist",
+    specs="Fluorescent panels + tape bands on legs · can combine with a vest to reach a higher ensemble class",
+    body="Leg bands move as you walk, which helps drivers and plant operators pick out a person against a cluttered background. Some standards allow a vest-plus-trousers ensemble to reach a higher class than the vest alone, but only when the combination is certified or specified that way — do not assume two Class 2 items automatically equal Class 3. Check the label and your site rules before relying on an ensemble."),
+   dict(name="Breakaway and mesh hi-vis vests",
+    best="Best for hot climates and work near rotating equipment",
+    specs="Mesh background for airflow · breakaway shoulders/sides on some models · class as labelled",
+    body="Mesh vests are far more wearable in heat, and breakaway designs release if snagged — relevant around rotating plant and conveyors. The trade-offs are durability and dirt: mesh soils and tears faster, and not every mesh or breakaway vest carries the class your task requires. Read the certification label rather than assuming any bright vest qualifies.")],
+  mistakes=["Assuming any bright vest is compliant: without a standards label stating class and type, it is just clothing.",
+   "Wearing the vest open, under a harness or backpack, or several sizes too small over winter layers, so tape bands are hidden or broken up.",
+   "Keeping a faded, oil-stained vest in service for years: fluorescence and tape performance degrade, and manufacturers state maximum wash cycles for a reason.",
+   "Mixing standards carelessly: an EN ISO 20471 garment may not satisfy an ANSI 107 Type R requirement, and vice versa. Match the label to the rule that governs your work."],
+  faqs=[("Class 2 or Class 3 hi-vis?","Class 2 covers most construction sites. Class 3 is for higher-risk exposure — fast traffic, night work, poor visibility — and is often mandated for road work. Your site rules and road authority decide; when in doubt, ask before buying."),
+        ("Vest or jacket?","A vest over your own layers for flexibility and summer work; a certified hi-vis jacket when you need waterproofing, insulation and Class 3 sleeves in one garment."),
+        ("How long does a hi-vis vest last?","Until fluorescence fades, tape cracks or dirt will not wash out — manufacturers print a maximum number of wash cycles on the label. Inspect it like any other PPE and replace it when it looks dull next to a new one."),
+        ("Yellow or orange hi-vis?","Both are standard fluorescent colours. Follow site or sector rules first — some rail and road regimes mandate one colour — then choose whichever contrasts better with your background.")]),
 ]
 
 CSS = """*{box-sizing:border-box}
