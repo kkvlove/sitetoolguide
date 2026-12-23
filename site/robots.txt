@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://kkvlove.github.io/sitetoolguide/sitemap.xml
+Sitemap: https://kkvlove.github.io/sitetoolguide/construction-ai/sitemap.xml
+Sitemap: https://kkvlove.github.io/sitetoolguide/claude-skills/sitemap.xml

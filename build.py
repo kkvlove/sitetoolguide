@@ -862,6 +862,7 @@ NAV = [("Home", ""), ("Outdoor & Workwear", "category-outdoor-workwear.html"),
        ("Measuring Tools", "category-measuring-tools.html"), ("Safety Gear", "category-safety-gear.html"),
        ("About", "about.html"), ("Editorial Policy", "editorial-policy.html"),
        ("Partner With Us", "partner-with-us.html"),
+       ("Construction AI Tools", "construction-ai/"), ("Claude Skills", "claude-skills/"),
        ("Contact", "contact.html"), ("Affiliate Disclosure", "affiliate-disclosure.html")]
 
 def page(title, desc, path, body, schema=None, og_type="article"):
@@ -884,6 +885,7 @@ def page(title, desc, path, body, schema=None, og_type="article"):
 <main>{body}</main>
 <footer>{SITE} — {TAG}.<br>Operated by Adrian He, Chongqing, China · <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a><br>
 <a href="{BASE}/about.html">About</a> · <a href="{BASE}/editorial-policy.html">Editorial Policy</a> · <a href="{BASE}/partner-with-us.html">Partner With Us</a> · <a href="{BASE}/contact.html">Contact</a> · <a href="{BASE}/affiliate-disclosure.html">Affiliate Disclosure</a> · <a href="{BASE}/privacy.html">Privacy</a><br>
+Also from SiteToolGuide: <a href="{BASE}/construction-ai/">Construction AI Tools Directory</a> · <a href="{BASE}/claude-skills/">Claude Skills Directory</a><br>
 Prices and specs change; verify with the retailer/manufacturer before buying.</footer>
 </body></html>"""
 
@@ -992,6 +994,8 @@ def main():
 <p>{TAG}. Every guide states its method, checks manufacturer specs and published standards, and discloses affiliate status. No paid placements, no invented test results. Updated {TODAY} · {len(ARTICLES)} guides.</p></div>
 <p>Our <a href="{BASE}/category-outdoor-workwear.html">outdoor &amp; workwear guides</a> cover the gear crews actually wear in bad weather — waterproof work boots, rain gear, headlamps, winter gloves and layering systems — the same categories outdoor and workwear retailers stock, reviewed from a working site engineer's perspective. Measuring-tool and safety-gear guides apply the same method to instruments and PPE.</p>
 {sections}
+<h2>Our directories</h2>
+<p>SiteToolGuide also maintains two searchable directories, curated by the same operator: the <a href="{BASE}/construction-ai/">Construction AI Tools Directory</a> (394 construction software and AI tools with plain-English summaries and official links) and the <a href="{BASE}/claude-skills/">Claude Skills Directory</a> (Claude Skills from official and community GitHub repositories, with install guides and source links). Directory listings are not endorsements; see our <a href="{BASE}/editorial-policy.html">editorial policy</a>.</p>
 {AUTHOR_BOX}"""
     home = page("Construction Measuring Tools, Safety Gear & Outdoor Workwear Guides",
         "Buyer's guides for laser measures, laser levels, construction safety gear and outdoor workwear (waterproof boots, rain gear, headlamps, winter layering), written from 6 years of site engineering experience.",
@@ -1008,13 +1012,29 @@ def main():
       f"""{breadcrumb([("Home", ""), ("Affiliate Disclosure", None)])}
 <h1>Affiliate Disclosure</h1><p>SiteToolGuide is a reader-supported buyer's guide. Once approved, we may earn a commission through PartnerStack, AvantLink, CJ Affiliate, Awin and the Amazon Associates Program when you buy through links on this site, at no extra cost to you.</p>
 <p><strong>Current status ({TODAY}):</strong> affiliate accounts are not yet approved. Outbound links go to retailer and brand pages for specification checking and currently earn nothing; if a program approves us, qualifying links may earn a commission at no extra cost to you.</p>
+<p>This disclosure also covers our directories — the <a href="{BASE}/construction-ai/">Construction AI Tools Directory</a> and the <a href="{BASE}/claude-skills/">Claude Skills Directory</a>. Directory listings are not endorsements and are never pay-to-rank; outbound links there currently earn nothing.</p>
 <p>Recommendations are based on manufacturer specifications, published standards (ANSI/ISEA, ASTM, EN/ISO, OSHA, NIOSH) and the editor's construction site experience. We do not accept payment for placement or ranking, and we do not claim hands-on lab testing we have not performed. See our <a href="{BASE}/editorial-policy.html">editorial policy</a>.</p>""")
     open(os.path.join(OUT, "affiliate-disclosure.html"), "w").write(disc)
     priv = page("Privacy Policy", "What data SiteToolGuide collects (almost none).", "privacy.html",
       f"""{breadcrumb([("Home", ""), ("Privacy Policy", None)])}
-<h1>Privacy Policy</h1><p>This is a static website. We do not run accounts, comments, or contact forms, and we do not sell personal data.</p>
-<p>Our hosting provider may log standard server data (IP address, browser type, pages visited) for security and operations. If we add analytics or affiliate links in future, this page will be updated before they go live, and affiliate networks may set cookies to attribute purchases.</p>
-<p>Questions: contact the site editor at <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a>.</p>""")
+<h1>Privacy Policy</h1>
+<p class="meta">Last updated 2026-12-23 · Applies to SiteToolGuide and its directories (Construction AI Tools, Claude Skills)</p>
+<h2>Who operates this site</h2>
+<p>SiteToolGuide is operated by <strong>Adrian He (Jiangling He)</strong>, based in Chongqing, China. Contact: <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a>. This page describes what actually happens on the site today — nothing planned is described as already live.</p>
+<h2>What we collect directly</h2>
+<p>Almost nothing. This is a static website: we run no accounts, no comments and no contact forms, and we do not sell personal data. If you email us, we use your email address and message only to reply and to handle corrections or enquiries, and we keep the thread in our mailbox.</p>
+<h2>Hosting logs</h2>
+<p>The site is hosted on GitHub Pages. GitHub may log standard server data (IP address, browser type, pages visited, timestamps) for security and operations, under GitHub's own privacy statement. We do not receive or process those logs ourselves.</p>
+<h2>Advertising</h2>
+<p>Pages on the main SiteToolGuide site load the Google AdSense script. Google and its partners may use cookies or similar technologies to serve and measure ads, including personalised ads based on your visits to this and other sites. You can review and control this in <a href="https://myadcenter.google.com/" rel="noopener">Google My Ad Center</a> and at <a href="https://policies.google.com/technologies/ads" rel="noopener">Google's advertising policies</a>. The two directories do not load the AdSense script.</p>
+<h2>Affiliate links</h2>
+<p>Our affiliate accounts are <strong>not yet approved</strong>, so outbound retailer, brand and directory links currently earn us nothing and set no affiliate attribution cookies through us. If a program approves us in future, qualifying links may earn a commission and the network may set cookies to attribute purchases; this page and our <a href="{BASE}/affiliate-disclosure.html">affiliate disclosure</a> will be updated before such links go live.</p>
+<h2>Analytics and newsletters</h2>
+<p>We do not currently run web analytics or a newsletter on these sites, so there is no analytics tracking or mailing-list data to describe. If that changes, this page will be updated before the tool goes live, naming the provider and what it collects.</p>
+<h2>Outbound links</h2>
+<p>Guides and directory listings link to retailer, brand, vendor and GitHub pages. Those sites have their own privacy policies; we are not responsible for their data practices.</p>
+<h2>Your choices and questions</h2>
+<p>You can block or delete cookies in your browser settings; the site works without them. For any privacy question, or to ask what email correspondence we hold about you, contact <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a>.</p>""")
     open(os.path.join(OUT, "privacy.html"), "w").write(priv)
     about = page("About", "SiteToolGuide is operated by Adrian He (Jiangling He), a civil site engineer in Chongqing, China: buyer's guides for measuring tools, safety gear and outdoor workwear.", "about.html",
       f"""{breadcrumb([("Home", ""), ("About", None)])}
@@ -1025,6 +1045,7 @@ def main():
 <p>He also operates e-commerce stores (Amazon US/Japan and a Xianyu shop in China), so product and retail coverage comes from day-to-day selling as well as site work, not from press releases.</p>
 <h2>What we publish</h2>
 <p>English buyer's guides in four categories: <a href="{BASE}/category-outdoor-workwear.html">outdoor &amp; workwear</a> (waterproof boots, rain gear, headlamps, winter layering), <a href="{BASE}/category-measuring-tools.html">measuring tools</a>, <a href="{BASE}/category-safety-gear.html">safety gear</a> and site tools — {len(ARTICLES)} guides and growing, each date-stamped and reviewed against manufacturer specifications and published standards.</p>
+<p>We also maintain two directories: the <a href="{BASE}/construction-ai/">Construction AI Tools Directory</a> (394 tools) and the <a href="{BASE}/claude-skills/">Claude Skills Directory</a>. Listings there are curated indexes with official/source links, not endorsements.</p>
 <h2>How we work</h2>
 <p>Method: manufacturer datasheets, published standards and vendor documentation checked at publication; clear disclosure of affiliate status; and no invented hands-on test claims. Full detail in our <a href="{BASE}/editorial-policy.html">editorial policy</a>.</p>
 <p class="meta">Page last updated: {TODAY}. Content guides are reviewed and date-stamped on each page.</p>
@@ -1038,7 +1059,7 @@ LinkedIn: <a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.
     policy = page("Editorial Policy", "How SiteToolGuide researches, writes and updates buyer's guides: sources, standards, affiliate rules and corrections.", "editorial-policy.html",
       f"""{breadcrumb([("Home", ""), ("Editorial Policy", None)])}
 <h1>Editorial Policy — How We Review</h1>
-<p class="meta">Last updated {TODAY} · Applies to every guide on SiteToolGuide</p>
+<p class="meta">Last updated 2026-12-23 · Applies to every guide on SiteToolGuide and to listings in our Construction AI Tools and Claude Skills directories</p>
 <h2>What kind of publisher we are</h2>
 <p>SiteToolGuide is a content and product-comparison publisher. We write buyer's guides for readers actively choosing measuring tools, safety gear and outdoor workwear. We do not run coupon, cashback, toolbar, incentivised-traffic or brand-term paid-search models.</p>
 <h2>Sources</h2>
@@ -1053,6 +1074,16 @@ LinkedIn: <a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.
 <p>Once approved, some links may earn a commission through affiliate networks such as PartnerStack, AvantLink, CJ Affiliate, Awin and Amazon Associates, at no extra cost to the reader. Until approval, outbound retailer/brand links earn nothing. Commission never determines inclusion or ranking; we do not accept paid placement. Every guide carries a disclosure, and the full position is on our <a href="{BASE}/affiliate-disclosure.html">affiliate disclosure</a> page.</p>
 <h2>Updates and corrections</h2>
 <p>Guides are date-stamped and reviewed when standards, model lines or specifications change. If you spot an error — a wrong standard, an outdated specification, a broken link — email <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a> and we will check the source and correct the page.</p>
+<h2>Directory listings</h2>
+<p>The <a href="{BASE}/construction-ai/">Construction AI Tools Directory</a> lists real construction software and AI tools, each checked for a working official website before listing, summarised in our own words from the vendor's public documentation and the editor's site experience. The <a href="{BASE}/claude-skills/">Claude Skills Directory</a> indexes Claude Skills from public GitHub repositories, showing public metadata (name, description, category, source) and linking back to the original project; we do not copy skill body text.</p>
+<ul>
+<li><strong>Fit:</strong> a tool or skill is listed because it is real, publicly reachable and relevant to its directory — never because anyone paid. Listings are not endorsements, certifications or safety approvals.</li>
+<li><strong>Price:</strong> we do not publish prices we cannot verify from the official source at listing time; check the official site for current pricing and terms.</li>
+<li><strong>Data:</strong> counts and categories are maintained from the listing data itself. Where a total cannot be verified against deduplicated source data, we do not publish the total.</li>
+<li><strong>Export/source:</strong> every listing links to the official website or original repository so readers can verify claims at the source.</li>
+<li><strong>Support:</strong> we do not provide support for listed products. Corrections, removal requests and listing submissions go to <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a>; verified errors are corrected and stale listings removed.</li>
+<li><strong>Categories:</strong> each listing has one primary category, used for counts, and at most one secondary tag, which is never double-counted. Near-duplicate or related products (for example a product and its parent company) are kept as separate listings only where each has its own official presence, with a cross-note explaining the relationship.</li>
+</ul>
 <h2>Author</h2>
 <p>Guides are written by Adrian He (Jiangling He), civil site engineer. Background on the <a href="{BASE}/about.html">About page</a>.</p>""")
     open(os.path.join(OUT, "editorial-policy.html"), "w").write(policy)
@@ -1063,6 +1094,7 @@ LinkedIn: <a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.
 <div class="card"><h3>Email</h3><p><a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a></p>
 <p>For corrections to guides, affiliate program questions, and merchant or network enquiries. We read every message; replies come from the operator directly.</p></div>
 <div class="card"><h3>Professional profile</h3><p>LinkedIn: <a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.com/in/jiangling-he-a23117440</a></p></div>
+<div class="card"><h3>Anti-fraud note</h3><p>We only contact people from <strong>yundianmiao@outlook.com</strong> and this website. We will never ask you for identity documents, bank cards, passwords, verification codes, or any payment to be listed, reviewed or "approved". Anyone asking for those in our name is not us — do not send anything, and please forward the message to the email above so we can warn others.</p></div>
 <p>Before writing, you may find the answer in our <a href="{BASE}/editorial-policy.html">editorial policy</a> (how we review), <a href="{BASE}/affiliate-disclosure.html">affiliate disclosure</a> (how we earn), or <a href="{BASE}/about.html">About page</a> (who we are).</p>
 <p class="meta">Page last updated: {TODAY}.</p>""")
     open(os.path.join(OUT, "contact.html"), "w").write(contact)
@@ -1073,6 +1105,7 @@ LinkedIn: <a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.
 <h2>What SiteToolGuide is</h2>
 <p>SiteToolGuide is an English-language <strong>content and product-comparison publisher</strong> for people choosing construction measuring tools, safety gear and outdoor workwear. It is operated by Adrian He (Jiangling He), a civil site engineer with six years on residential, highway and high-speed-rail sites in China (Lanzhou, Weifang, Liangshan and Wuhan), progressing from site technician to engineering supervisor and planning &amp; scheduling supervisor. He also operates e-commerce stores, so coverage is informed by both site practice and day-to-day retail operations.</p>
 <p>The site currently publishes <strong>{len(ARTICLES)} buyer's guides</strong> across four categories: <a href="{BASE}/category-outdoor-workwear.html">outdoor &amp; workwear</a> (waterproof work boots, rain gear, headlamps, winter gloves, thermal base layers, work pants, packs and layering systems), <a href="{BASE}/category-measuring-tools.html">measuring tools</a> (laser distance measurers, laser levels, tape measures, angle finders), <a href="{BASE}/category-safety-gear.html">safety gear</a> (eye, hearing, respiratory, hand and knee protection) and site tools. Every guide is date-stamped, states its method, compares documented specifications, explains the governing standards (ANSI/ISEA, ASTM, EN/ISO, OSHA, NIOSH where relevant), lists common buying mistakes and answers reader FAQs.</p>
+<p>Alongside the guides, SiteToolGuide operates two directories under the same operator and disclosure rules: the <a href="{BASE}/construction-ai/">Construction AI Tools Directory</a> (394 tools) and the <a href="{BASE}/claude-skills/">Claude Skills Directory</a>. Directory listings are not endorsements and are never pay-to-rank.</p>
 <h2>Business model</h2>
 <ul>
 <li><strong>Affiliate content/comparison:</strong> once approved by a network or merchant, relevant guides link to the merchant's product or category pages. We may earn a commission at no extra cost to the reader. Until approval, outbound retailer/brand links earn nothing.</li>
@@ -1091,7 +1124,7 @@ LinkedIn: <a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.
 <p>We would rather start with a small number of well-matched programs, place links only where the product genuinely belongs in the comparison, and prove quality before expanding. If a merchant's range does not fit a guide, we will not force it in.</p>
 <h2>Promotion strategy</h2>
 <h3>1. Search (primary channel)</h3>
-<p>Each guide targets a real buying question, with a comparison table, selection criteria, standards explanation, mistakes to avoid and FAQs. Category pages and related-guide internal links keep readers moving between the shortlist and the detail. The sitemap is submitted to Google Search Console and Bing Webmaster Tools, new and updated URLs are pushed via IndexNow, and pages carry canonical URLs, Open Graph/Twitter metadata and Article/FAQ/Breadcrumb structured data. The next content phase adds problem-led long-tail guides (for example what IP ratings mean, composite vs steel toe trade-offs, and winter layering checklists) that link back into the main comparison guides.</p>
+<p>Each guide targets a real buying question, with a comparison table, selection criteria, standards explanation, mistakes to avoid and FAQs. Category pages and related-guide internal links keep readers moving between the shortlist and the detail. We plan to submit the three sitemaps (guides and both directories) to Google Search Console and Bing Webmaster Tools and to push new and updated URLs via IndexNow; pages already carry canonical URLs, Open Graph/Twitter metadata and Article/FAQ/Breadcrumb structured data. The next content phase adds problem-led long-tail guides (for example what IP ratings mean, composite vs steel toe trade-offs, and winter layering checklists) that link back into the main comparison guides.</p>
 <h3>2. Pinterest</h3>
 <p>Outdoor workwear is a visual, searchable category on Pinterest. We publish vertical Pins for the workwear and gear guides (boots, rain gear, headlamps, layering), organised into Outdoor Workwear and Site Tools boards, each linking to the full guide with affiliate disclosure where a link is monetised. Posting is manual and paced — quality over volume, no automated spam.</p>
 <h3>3. Quora and community answers</h3>
@@ -1101,19 +1134,19 @@ LinkedIn: <a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.
 <h3>5. Professional profile</h3>
 <p>The operator's LinkedIn profile (<a href="https://www.linkedin.com/in/jiangling-he-a23117440">linkedin.com/in/jiangling-he-a23117440</a>) identifies him as the site operator, so networks and merchants can verify a real person with a relevant professional background behind the site.</p>
 <h2>Honest status and 90-day plan</h2>
-<p>SiteToolGuide launched in December 2026 and is a new site: traffic is currently minimal and we do not claim otherwise. The first 90 days are for indexing, content depth and channel setup — Search Console and Bing verification and sitemap submission are done, IndexNow is live, and the content plan above is being executed guide by guide. We review search impressions and clicks at day 30, 60 and 90; if a channel produces nothing, we fix indexing and content first rather than buying traffic. We do not buy traffic, links or engagement at any stage.</p>
+<p>SiteToolGuide launched in December 2026 and is a new site: traffic is currently minimal and we do not claim otherwise. The first 90 days are for indexing, content depth and channel setup — Search Console and Bing verification and sitemap submission are planned next steps, IndexNow submission is planned once the sitemaps are registered, and the content plan above is being executed guide by guide. We review search impressions and clicks at day 30, 60 and 90; if a channel produces nothing, we fix indexing and content first rather than buying traffic. We do not buy traffic, links or engagement at any stage.</p>
 <h2>What we ask of partners</h2>
 <p>A fair trial with a small set of well-matched programs, clear brand and linking rules, and feedback if a placement or claim needs correcting — we correct pages promptly when a specification or standard changes. In return we offer relevant, disclosed, standards-based content written by a practitioner, no brand-term bidding, no coupon or cashback cannibalisation, and a named operator who answers email directly.</p>
 <p><strong>Contact:</strong> Adrian He (Jiangling He) · <a href="mailto:yundianmiao@outlook.com">yundianmiao@outlook.com</a> · Chongqing, China · <a href="https://www.linkedin.com/in/jiangling-he-a23117440">LinkedIn</a></p>""")
     open(os.path.join(OUT, "partner-with-us.html"), "w").write(partner)
     urls = ([f"{BASE}/"] + [f"{BASE}/category-{CAT_SLUGS[c]}.html" for c in cats]
             + [f"{BASE}/{a['slug']}.html" for a in ARTICLES]
-            + [f"{BASE}/about.html", f"{BASE}/editorial-policy.html", f"{BASE}/partner-with-us.html", f"{BASE}/contact.html",
+            + [f"{BASE}/construction-ai/", f"{BASE}/claude-skills/", f"{BASE}/about.html", f"{BASE}/editorial-policy.html", f"{BASE}/partner-with-us.html", f"{BASE}/contact.html",
                f"{BASE}/affiliate-disclosure.html", f"{BASE}/privacy.html"])
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
          "".join(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n"
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
-    open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
+    open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\nSitemap: {BASE}/construction-ai/sitemap.xml\nSitemap: {BASE}/claude-skills/sitemap.xml\n")
     print(f"built {len(ARTICLES)} articles, {len(cats)} categories, {len(urls)} urls -> {OUT}")
 
 if __name__ == "__main__":
