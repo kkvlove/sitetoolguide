@@ -2379,6 +2379,9 @@ footer a{color:#fff}
 .hero h1{color:#fff;margin-top:0}
 .hero p{color:#d7e7f5}
 .catband{background:#eef4fa;border-radius:10px;padding:14px 18px;margin:18px 0}
+.heroimg{margin:14px 0}
+.heroimg img{width:100%;height:auto;border-radius:12px;display:block}
+.heroimg figcaption{color:#667;font-size:12px;margin-top:6px}
 """
 
 CAT_SLUGS = {
@@ -2400,7 +2403,43 @@ NAV = [("Home", ""), ("Outdoor & Workwear", "category-outdoor-workwear.html"),
        ("Construction AI Tools", "construction-ai/"), ("Claude Skills", "claude-skills/"),
        ("Contact", "contact.html"), ("Affiliate Disclosure", "affiliate-disclosure.html")]
 
-def page(title, desc, path, body, schema=None, og_type="article"):
+# Real stock hero photos (collected 2026-12-24, credits in hero-images-stock/credits.md).
+# slug -> (image file, alt text, credit html or "" when attribution not required)
+HERO_IMAGES = {
+ "how-to-choose-cordless-impact-driver": ("impact-driver.jpg", "Cordless impact driver driving a screw into timber", ""),
+ "how-to-choose-cordless-angle-grinder": ("angle-grinder.jpg", "Angle grinder cutting square steel tube with sparks", ""),
+ "how-to-choose-cordless-sds-plus-rotary-hammer": ("rotary-hammer.jpg", "SDS rotary hammer drilling into concrete", ""),
+ "how-to-choose-cordless-framing-nailer": ("framing-nailer.jpg", "Pneumatic framing nailer fixing wall studs", ""),
+ "best-nail-guns-framing-finishing": ("framing-nailer.jpg", "Pneumatic framing nailer fixing wall studs", ""),
+ "how-to-choose-cordless-brad-nailer": ("brad-nailer.jpg", "Pin nailer fixing wood panelling trim",
+   'Photo: <a href="https://commons.wikimedia.org/wiki/File:Pinner_PT635N.jpg" rel="noopener">Lynxswoi</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a>, via Wikimedia Commons'),
+ "how-to-choose-cordless-finish-nailer": ("finish-nailer.jpg", "Angled-magazine finish nailer with a strip of finish nails",
+   'Photo: <a href="https://commons.wikimedia.org/wiki/File:Nail_gun_008.jpg" rel="noopener">Boatbuilder</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a>, via Wikimedia Commons'),
+ "how-to-choose-cordless-mitre-saw": ("mitre-saw.jpg", "Operator cutting timber on a mitre saw", ""),
+ "how-to-choose-cordless-table-saw": ("table-saw.jpg", "Feeding timber through a table saw", ""),
+ "how-to-choose-cordless-plunge-saw": ("track-saw.jpg", "Plunge saw mounted on a guide rail with dust extraction hose",
+   'Photo: <a href="https://commons.wikimedia.org/wiki/File:Track_saw.jpeg" rel="noopener">Blind cyclist</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons'),
+ "how-to-choose-cordless-impact-wrench": ("impact-wrench.jpg", "Cordless impact wrench on race car wheel lug nuts", ""),
+ "how-to-choose-cordless-oscillating-multi-tool": ("oscillating-tool.jpg", "Oscillating multi-tool with plunge blade on a workbench",
+   'Photo: <a href="https://commons.wikimedia.org/wiki/File:Craftsman_Oscillating_Multi-Tool_(5073775654).jpg" rel="noopener">Charles &amp; Hudson</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via Wikimedia Commons'),
+ "how-to-choose-cordless-jigsaw": ("jigsaw.jpg", "Jigsaw cutting a board, workpiece steadied by hand", ""),
+ "best-circular-saws-construction": ("circular-saw.jpg", "Cordless circular saw cutting boards outdoors", ""),
+ "best-reciprocating-saws-demolition": ("reciprocating-saw.jpg", "Reciprocating saw on a workbench",
+   'Photo: <a href="https://commons.wikimedia.org/wiki/File:DeWalt_Reciprocating_Saw_(5073128275).jpg" rel="noopener">Charles &amp; Hudson</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via Wikimedia Commons'),
+ "best-cordless-drill-driver-site-diy": ("cordless-drill.jpg", "Cordless drill driver boring into a timber board", ""),
+}
+
+def hero_html(a):
+    item = HERO_IMAGES.get(a["slug"])
+    if not item:
+        return ""
+    fname, alt, credit = item
+    cap = f"<figcaption>{credit}</figcaption>" if credit else ""
+    return (f'<figure class="heroimg"><img src="{BASE}/images/{fname}" alt="{html.escape(alt)}" '
+            f'width="1600" height="1067" fetchpriority="high">{cap}</figure>')
+
+
+def page(title, desc, path, body, schema=None, og_type="article", og_image=None):
     canon = f"{BASE}/{path}" if path else f"{BASE}/"
     ld = ""
     if schema:
@@ -2414,7 +2453,7 @@ def page(title, desc, path, body, schema=None, og_type="article"):
 <link rel="canonical" href="{canon}">
 <meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:type" content="{og_type}"><meta property="og:url" content="{canon}"><meta property="og:site_name" content="{SITE}">
-<meta name="twitter:card" content="summary"><meta name="robots" content="index,follow"><meta name="msvalidate.01" content="5FA2BAF957CDC9B54AD197EFB39D8137" />
+{f'<meta property="og:image" content="{og_image}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{og_image}">' if og_image else '<meta name="twitter:card" content="summary">'}<meta name="robots" content="index,follow"><meta name="msvalidate.01" content="5FA2BAF957CDC9B54AD197EFB39D8137" />
 <link rel="stylesheet" href="{BASE}/style.css">{ld}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9358198500312097" crossorigin="anonymous"></script></head><body>
 <header><a class="brand" href="{BASE}/">{SITE}</a><div class="tagline">{TAG}</div><nav>{nav}</nav></header>
 <main>{body}</main>
@@ -2470,6 +2509,7 @@ def article_html(a):
     body = f"""{breadcrumb([("Home", ""), (a["cat"], cat_path), (a["title"], None)])}
 <p class="meta">{html.escape(a['cat'])} · Updated {TODAY} · By Adrian He, civil site engineer (6 years highway, bridge &amp; building sites)</p>
 <h1>{html.escape(a['title'])}</h1>
+{hero_html(a)}
 <div class="disclosure"><strong>Affiliate disclosure:</strong> Outbound links on this page go to retailer and brand product/category pages so you can check current models and specifications. Our affiliate accounts are not yet approved, so these links currently earn us nothing. Recommendations are based on manufacturer specs, published standards and site experience, not paid placement. See <a href="{BASE}/affiliate-disclosure.html">full disclosure</a> and our <a href="{BASE}/editorial-policy.html">editorial policy</a>.</div>
 <p>{html.escape(a['intro'])}</p>
 <h2>Quick comparison</h2><div class="tablewrap"><table><tr><th>Pick</th><th>Best for</th><th>Key specs</th></tr>{rows}</table></div>
@@ -2489,7 +2529,8 @@ def article_html(a):
          "author": {"@type": "Person", "name": "Adrian He", "jobTitle": "Civil site engineer",
                     "url": f"{BASE}/about.html"},
          "publisher": {"@type": "Organization", "name": SITE, "url": f"{BASE}/"},
-         "mainEntityOfPage": f"{BASE}/{a['slug']}.html"},
+         "mainEntityOfPage": f"{BASE}/{a['slug']}.html",
+         **({"image": f"{BASE}/images/{HERO_IMAGES[a['slug']][0]}"} if a["slug"] in HERO_IMAGES else {})},
         {"@context": "https://schema.org", "@type": "FAQPage",
          "mainEntity": [{"@type": "Question", "name": q,
                          "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in a["faqs"]]},
@@ -2499,7 +2540,8 @@ def article_html(a):
              {"@type": "ListItem", "position": 2, "name": a["cat"], "item": f"{BASE}/{cat_path}"},
              {"@type": "ListItem", "position": 3, "name": a["title"]}]},
     ]
-    return page(a["title"], a["desc"], a["slug"] + ".html", body, schema)
+    og_img = f"{BASE}/images/{HERO_IMAGES[a['slug']][0]}" if a["slug"] in HERO_IMAGES else None
+    return page(a["title"], a["desc"], a["slug"] + ".html", body, schema, og_image=og_img)
 
 def category_html(cat):
     arts = [a for a in ARTICLES if a["cat"] == cat]
@@ -2517,6 +2559,12 @@ def category_html(cat):
 
 def main():
     os.makedirs(OUT, exist_ok=True)
+    import shutil
+    img_src = os.path.join(os.path.dirname(__file__), "hero-images-stock")
+    img_dst = os.path.join(OUT, "images")
+    os.makedirs(img_dst, exist_ok=True)
+    for fname in {v[0] for v in HERO_IMAGES.values()}:
+        shutil.copy(os.path.join(img_src, fname), os.path.join(img_dst, fname))
     with open(os.path.join(OUT, "style.css"), "w") as f:
         f.write(CSS)
     cats = []
