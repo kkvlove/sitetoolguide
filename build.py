@@ -595,7 +595,7 @@ OUTBOUND = {
  "best-insulated-tools-electrical-work": [
   ("Wiha Tools (official site)", "https://www.wihatools.com/", "insulated screwdrivers and pliers"),
   ("Klein Tools (official site)", "https://www.kleintools.com/", "insulated hand tools"),
-  ("Grainger safety catalogue", "https://www.grainger.com/category/safety", "insulated tool listings")],
+  ("Grainger safety catalogue", "https://www.grainger.com/search?searchQuery=insulated+tool", "insulated tool listings")],
  "best-arc-flash-clothing-ppe": [
   ("Bulwark (official site)", "https://www.bulwark.com/", "arc-rated and flame-resistant clothing"),
   ("Tyndale USA (official site)", "https://www.tyndaleusa.com/", "arc-rated clothing programmes"),
@@ -611,11 +611,11 @@ OUTBOUND = {
  "best-sound-level-meters-noise-surveys": [
   ("Extech Instruments (official site)", "https://www.extech.com/", "sound level meters and calibrators"),
   ("Fluke (official site)", "https://www.fluke.com/", "noise and environmental meters"),
-  ("Grainger safety catalogue", "https://www.grainger.com/category/safety", "sound level meter listings")],
+  ("Grainger safety catalogue", "https://www.grainger.com/search?searchQuery=sound+level+meter", "sound level meter listings")],
  "best-laser-distance-measurer-construction": [
   ("Bosch Tools (official site)", "https://www.boschtools.com/", "GLM laser measure range and datasheets"),
   ("Leica Geosystems (official site)", "https://www.leica-geosystems.com/", "DISTO laser distance meters"),
-  ("Grainger safety & tools catalogue", "https://www.grainger.com/category/safety", "US industrial retailer listings")],
+  ("Grainger safety & tools catalogue", "https://www.grainger.com/search?searchQuery=us+industrial+retailer", "US industrial retailer listings")],
  "bosch-glm165-vs-leica-disto-d2": [
   ("Bosch Tools (official site)", "https://www.boschtools.com/", "GLM165-27CG specifications"),
   ("Leica Geosystems (official site)", "https://www.leica-geosystems.com/", "DISTO D2 specifications")],
@@ -639,7 +639,7 @@ OUTBOUND = {
   ("Magid Glove & Safety (official site)", "https://www.magidglove.com/", "ANSI cut-level glove range"),
   ("Ergodyne (official site)", "https://www.ergodyne.com/", "work gloves and PPE")],
  "best-hearing-protection-construction": [
-  ("Grainger safety catalogue", "https://www.grainger.com/category/safety", "earplugs and earmuffs with NRR ratings"),
+  ("Grainger safety catalogue", "https://www.grainger.com/search?searchQuery=earplugs+and+earmuffs+with+nrr+ratings", "earplugs and earmuffs with NRR ratings"),
   ("Uline (official site)", "https://www.uline.com/", "hearing protection listings"),
   ("Ergodyne (official site)", "https://www.ergodyne.com/", "hearing protection range")],
  "best-respirator-concrete-dust-silica": [
@@ -648,7 +648,7 @@ OUTBOUND = {
   ("GVS (official site)", "https://www.gvs.com/", "respiratory protection range")],
  "best-knee-pads-concrete-work": [
   ("Ergodyne (official site)", "https://www.ergodyne.com/", "ProFlex knee pad range"),
-  ("Grainger safety catalogue", "https://www.grainger.com/category/safety", "knee pad listings"),
+  ("Grainger safety catalogue", "https://www.grainger.com/search?searchQuery=knee+pad", "knee pad listings"),
   ("Uline (official site)", "https://www.uline.com/", "knee protection listings")],
  "best-tool-belt-site-engineer": [
   ("Klein Tools (official site)", "https://www.kleintools.com/", "tool belts and pouches"),
@@ -713,7 +713,7 @@ OUTBOUND = {
   ("KEEN Utility work boots", "https://www.keenfootwear.com/collections/work", "composite-toe models"),
   ("Danner men's work boots", "https://www.danner.com/men/work", "steel and composite toe models")],
  "what-nrr-rating-construction-hearing-protection": [
-  ("Grainger safety catalogue", "https://www.grainger.com/category/safety", "NRR-rated plugs and muffs"),
+  ("Grainger safety catalogue", "https://www.grainger.com/search?searchQuery=nrrrated+plugs+and+muffs", "NRR-rated plugs and muffs"),
   ("Uline (official site)", "https://www.uline.com/", "hearing protection listings"),
   ("Ergodyne (official site)", "https://www.ergodyne.com/", "hearing protection range")],
  "best-cordless-drill-driver-site-diy": [
@@ -734,7 +734,7 @@ OUTBOUND = {
   ("Stanley Tools (official site)", "https://www.stanleytools.com/", "spirit levels")],
  "best-hard-hats-construction-ansi-en397": [
   ("Ergodyne (official site)", "https://www.ergodyne.com/", "hard hats and PPE"),
-  ("Grainger safety catalogue", "https://www.grainger.com/category/safety", "ANSI hard hats and helmets"),
+  ("Grainger safety catalogue", "https://www.grainger.com/search?searchQuery=ansi+hard+hats+and+helmets", "ANSI hard hats and helmets"),
   ("Uline (official site)", "https://www.uline.com/", "hard hat listings")],
  "best-tripod-work-lights-site": [
   ("Milwaukee Tool (official site)", "https://www.milwaukeetool.com/", "tripod and area lights"),
@@ -743,7 +743,7 @@ OUTBOUND = {
  "best-ice-cleats-work-boots-winter": [
   ("Kahtoola (official site)", "https://kahtoola.com/", "traction devices for boots"),
   ("Ergodyne (official site)", "https://www.ergodyne.com/", "ice traction PPE"),
-  ("Grainger safety catalogue", "https://www.grainger.com/category/safety", "ice cleats and traction aids")],
+  ("Grainger safety catalogue", "https://www.grainger.com/search?searchQuery=ice+cleats+and+traction+aids", "ice cleats and traction aids")],
  "best-wall-scanners-stud-finders-construction": [
   ("Bosch Tools (official site)", "https://www.boschtools.com/", "wall scanners and detectors"),
   ("DeWalt (official site)", "https://www.dewalt.com/", "stud finders and scanners"),
@@ -755,9 +755,9 @@ OUTBOUND = {
  "best-moisture-meters-construction": [
   ("Wagner Meters (official site)", "https://www.wagnermeters.com/", "pinless moisture meters"),
   ("Fluke (official site)", "https://www.fluke.com/", "moisture and environmental meters"),
-  ("Grainger safety catalogue", "https://www.grainger.com/category/safety", "moisture meter listings")],
+  ("Grainger safety catalogue", "https://www.grainger.com/search?searchQuery=moisture+meter", "moisture meter listings")],
  "best-first-aid-kits-construction-site": [
-  ("Grainger safety catalogue", "https://www.grainger.com/category/safety", "ANSI first aid kits"),
+  ("Grainger safety catalogue", "https://www.grainger.com/search?searchQuery=ansi+first+aid+kits", "ANSI first aid kits"),
   ("Uline (official site)", "https://www.uline.com/", "first aid kit listings"),
   ("Ergodyne (official site)", "https://www.ergodyne.com/", "first aid and PPE")],
  "best-measuring-wheels-survey": [
@@ -770,7 +770,7 @@ OUTBOUND = {
   ("Klein Tools (official site)", "https://www.kleintools.com/", "utility knives and hand tools")],
  "best-fall-arrest-harness-construction": [
   ("Ergodyne (official site)", "https://www.ergodyne.com/", "fall protection harnesses"),
-  ("Grainger safety catalogue", "https://www.grainger.com/category/safety", "ANSI fall protection"),
+  ("Grainger safety catalogue", "https://www.grainger.com/search?searchQuery=ansi+fall+protection", "ANSI fall protection"),
   ("Uline (official site)", "https://www.uline.com/", "safety harness listings")],
  "best-upf-sun-protection-clothing-outdoor-work": [
   ("Fristads workwear (official site)", "https://www.fristads.com/en", "UV-protective workwear"),
@@ -1963,7 +1963,7 @@ def article_html(a):
     body = f"""{breadcrumb([("Home", ""), (a["cat"], cat_path), (a["title"], None)])}
 <p class="meta">{html.escape(a['cat'])} · Updated {TODAY} · By Adrian He, civil site engineer (6 years highway, bridge &amp; building sites)</p>
 <h1>{html.escape(a['title'])}</h1>
-<div class="disclosure"><strong>Affiliate disclosure:</strong> Outbound links on this page go to retailer and brand product/category pages so you can check current models and specifications. If our affiliate accounts are approved, some of those links may earn us a commission at no extra cost to you; until approval they earn nothing. Recommendations are based on manufacturer specs, published standards and site experience, not paid placement. See <a href="{BASE}/affiliate-disclosure.html">full disclosure</a> and our <a href="{BASE}/editorial-policy.html">editorial policy</a>.</div>
+<div class="disclosure"><strong>Affiliate disclosure:</strong> Outbound links on this page go to retailer and brand product/category pages so you can check current models and specifications. Our affiliate accounts are not yet approved, so these links currently earn us nothing. Recommendations are based on manufacturer specs, published standards and site experience, not paid placement. See <a href="{BASE}/affiliate-disclosure.html">full disclosure</a> and our <a href="{BASE}/editorial-policy.html">editorial policy</a>.</div>
 <p>{html.escape(a['intro'])}</p>
 <h2>Quick comparison</h2><div class="tablewrap"><table><tr><th>Pick</th><th>Best for</th><th>Key specs</th></tr>{rows}</table></div>
 <h2>How to choose</h2><ul>{crit}</ul>
